@@ -218,8 +218,8 @@ export const awardImages: GalleryItem[] = [
   },
   {
     src: '/awards/india-awards-trophies.jpg',
-    alt: 'India 500 CEO Awards and India 5000 Best MSME Awards trophies',
-    caption: 'India 500 CEO Awards and India 5000 Best MSME Awards trophies',
+    alt: 'India 500 CEO Awards, Rashtriya Udyog Ratan Award and India 5000 Best MSME Awards trophies',
+    caption: 'Trophies — India 500 CEO Awards 2024, Rashtriya Udyog Ratan Award 2025, India 5000 Best MSME Awards 2024',
     category: 'award',
   },
   {

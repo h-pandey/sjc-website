@@ -78,7 +78,7 @@ export const en = {
         'Recognised by Tata Steel for safety compliance — a non-negotiable standard across every site we operate.',
       msmeTitle: 'Award-winning MSME',
       msmeDesc:
-        'India 5000 Best MSME Awards winner in 2024 and 2026 — excellence in heavy structural fabrication and erection.',
+        'India 5000 Best MSME Awards winner in 2024 and 2026 — recognised for quality, excellence and customer satisfaction.',
       workforceTitle: '800+ skilled workforce',
       workforceDesc:
         '350+ at TSK & JSP Angul, 450+ under L&T — technicians with 15+ years average experience in steel plant erection.',
@@ -119,7 +119,7 @@ export const en = {
     quotes: [
       { quote: 'Certificate of Appreciation for outstanding contribution to TSK Phase-II Expansion Project.', source: 'Tata Steel', year: '2025' },
       { quote: 'Best Safety Compliance Business Partner — Service Category.', source: 'Tata Steel', year: '2024' },
-      { quote: 'India 5000 Best MSME Awards — Winner for heavy structural fabrication and erection.', source: 'India 5000', year: '2026' },
+      { quote: 'Excellence Award for Heavy Structural Fabrication & Erection.', source: 'National Achievers Recognition Forum', year: '2026' },
     ],
   },
   resourceHub: {
@@ -297,18 +297,20 @@ export const en = {
       total: 'Total recognitions listed',
     },
     certificates: { eyebrow: 'Certificates', title: 'Award documents' },
+    // Years and organisers checked against the certificates and trophy plates (Nov 2026).
+    // India 500 CEO Awards is an India 5000 award (2024); NARF's CEO award is "CEO of the Year" (2025).
     items: [
       { year: '2024', title: '4-Star Safety Rating', org: 'Tata Steel' },
       { year: '2024', title: 'India 5000 Best MSME Awards — Winner', org: 'India 5000' },
+      { year: '2024', title: 'India 500 CEO Awards — Winner', org: 'India 5000' },
       { year: '2024', title: 'Certificate of Appreciation — Best Safety Compliance Business Partner', org: 'Tata Steel (Service Category)' },
       { year: '2024', title: 'Vendors Conclave — Token of Appreciation', org: 'Tata Steel Kalinganagar' },
-      { year: '2025', title: 'Universal Global Excellence Award — Winner', org: 'Universal Global' },
+      { year: '2025', title: 'Universal Global Excellence Award — Winner', org: 'UGE Awards (Divas Entertainment)' },
       { year: '2025', title: 'Rashtriya Udyog Ratan Award — Winner', org: 'National Achievers Recognition Forum' },
-      { year: '2025', title: 'India 500 CEO Awards — Winner', org: 'National Achievers Recognition Forum' },
+      { year: '2025', title: 'CEO of the Year Award', org: 'National Achievers Recognition Forum' },
       { year: '2025', title: 'Certificate of Appreciation — TSK PH-II Expansion', org: 'Tata Steel' },
       { year: '2026', title: 'Excellence Award — Heavy Structural Fabrication & Erection', org: 'National Achievers Recognition Forum' },
       { year: '2026', title: 'India 5000 Best MSME Awards — Winner', org: 'India 5000' },
-      { year: '2026', title: 'India 500 CEO Awards — Winner', org: 'National Achievers Recognition Forum' },
     ],
   },
   contact: {

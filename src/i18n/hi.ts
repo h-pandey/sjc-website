@@ -78,7 +78,7 @@ export const hi: Translations = {
       safetyTitle: '4-स्टार सुरक्षा रेटिंग',
       safetyDesc: 'टाटा स्टील द्वारा सुरक्षा अनुपालन के लिए मान्यता — हर साइट पर अनिवार्य मानक।',
       msmeTitle: 'पुरस्कृत MSME',
-      msmeDesc: 'India 5000 Best MSME Awards 2024 और 2026 — भारी संरचनात्मक फेब्रिकेशन और इरेक्शन में उत्कृष्टता।',
+      msmeDesc: 'India 5000 Best MSME Awards 2024 और 2026 — गुणवत्ता, उत्कृष्टता और ग्राहक संतुष्टि के लिए सम्मानित।',
       workforceTitle: '800+ कुशल कार्यबल',
       workforceDesc: 'TSK और JSP अंगुल में 350+, L&T के तहत 450+ — औसत 15+ वर्ष अनुभव।',
     },
@@ -118,7 +118,7 @@ export const hi: Translations = {
     quotes: [
       { quote: 'TSK Phase-II Expansion Project में उत्कृष्ट योगदान के लिए प्रशंसा पत्र।', source: 'Tata Steel', year: '2025' },
       { quote: 'Best Safety Compliance Business Partner — Service Category।', source: 'Tata Steel', year: '2024' },
-      { quote: 'India 5000 Best MSME Awards — भारी संरचनात्मक fabrication और erection में विजेता।', source: 'India 5000', year: '2026' },
+      { quote: 'भारी संरचनात्मक fabrication और erection के लिए Excellence Award।', source: 'National Achievers Recognition Forum', year: '2026' },
     ],
   },
   resourceHub: {
@@ -296,15 +296,15 @@ export const hi: Translations = {
     items: [
       { year: '2024', title: '4-Star Safety Rating', org: 'Tata Steel' },
       { year: '2024', title: 'India 5000 Best MSME Awards — Winner', org: 'India 5000' },
+      { year: '2024', title: 'India 500 CEO Awards — Winner', org: 'India 5000' },
       { year: '2024', title: 'Certificate of Appreciation — Best Safety Compliance Business Partner', org: 'Tata Steel (Service Category)' },
       { year: '2024', title: 'Vendors Conclave — Token of Appreciation', org: 'Tata Steel Kalinganagar' },
-      { year: '2025', title: 'Universal Global Excellence Award — Winner', org: 'Universal Global' },
+      { year: '2025', title: 'Universal Global Excellence Award — Winner', org: 'UGE Awards (Divas Entertainment)' },
       { year: '2025', title: 'Rashtriya Udyog Ratan Award — Winner', org: 'National Achievers Recognition Forum' },
-      { year: '2025', title: 'India 500 CEO Awards — Winner', org: 'National Achievers Recognition Forum' },
+      { year: '2025', title: 'CEO of the Year Award', org: 'National Achievers Recognition Forum' },
       { year: '2025', title: 'Certificate of Appreciation — TSK PH-II Expansion', org: 'Tata Steel' },
       { year: '2026', title: 'Excellence Award — Heavy Structural Fabrication & Erection', org: 'National Achievers Recognition Forum' },
       { year: '2026', title: 'India 5000 Best MSME Awards — Winner', org: 'India 5000' },
-      { year: '2026', title: 'India 500 CEO Awards — Winner', org: 'National Achievers Recognition Forum' },
     ],
   },
   contact: {

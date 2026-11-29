@@ -7,8 +7,9 @@ export const company = {
   email: 'contact@sjcprojects.in',
   phone: '+91 890 500 5000',
   phoneHref: 'tel:+918905005000',
-  location: 'Jajpur Road, Jajpur, Odisha 755019, India',
-  address: 'Jajpur Road, Jajpur, Odisha 755019',
+  // Registered address, as printed on the ISO 45001:2018 certificate.
+  location: 'Flat No. 304, Kirtan Apartment, Chorda Chowk, Jajpur Road, Odisha 755019, India',
+  address: 'Flat No. 304, Kirtan Apartment, Chorda Chowk, Jajpur Road, Odisha 755019',
   foundedBalaji: 1992,
   foundedSjc: 2016,
   activeSite: 'Tata Steel Kalinganagar & Jindal Steel Angul (Running)',

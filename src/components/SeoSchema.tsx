@@ -14,8 +14,8 @@ export function SeoSchema() {
     telephone: company.phone,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Jajpur Road',
-      addressLocality: 'Jajpur',
+      streetAddress: 'Flat No. 304, Kirtan Apartment, Chorda Chowk',
+      addressLocality: 'Jajpur Road',
       addressRegion: 'Odisha',
       postalCode: '755019',
       addressCountry: 'IN',
