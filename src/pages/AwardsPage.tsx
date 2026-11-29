@@ -2,7 +2,7 @@ import { awardImages } from '../data/gallery'
 import { useI18n } from '../i18n/context'
 import { PageHero, Reveal, Card, SectionHeading } from '../components/ui'
 import { GalleryGrid } from '../components/Gallery'
-import { Award, Star, Trophy } from 'lucide-react'
+import { Award, ShieldCheck, Star, Trophy } from 'lucide-react'
 
 export function AwardsPage() {
   const { t } = useI18n()
@@ -16,23 +16,31 @@ export function AwardsPage() {
 
       <section className="pb-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="mb-16 grid gap-6 sm:grid-cols-3">
+          <div className="mb-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             <Reveal>
-              <Card className="text-center">
+              <Card className="h-full text-center">
+                <ShieldCheck className="mx-auto h-8 w-8 text-emerald-400" />
+                <div className="font-display mt-4 text-2xl font-bold text-white">{t.iso.name}</div>
+                <p className="mt-2 text-sm text-slate-400">{t.iso.system}</p>
+                <p className="mt-2 text-xs text-slate-500">{t.iso.scope}</p>
+              </Card>
+            </Reveal>
+            <Reveal>
+              <Card className="h-full text-center">
                 <Star className="mx-auto h-8 w-8 text-amber-500" />
                 <div className="font-display mt-4 text-3xl font-bold text-white">4-Star</div>
                 <p className="mt-2 text-sm text-slate-400">{a.highlights.safety}</p>
               </Card>
             </Reveal>
             <Reveal delay={0.08}>
-              <Card className="text-center">
+              <Card className="h-full text-center">
                 <Trophy className="mx-auto h-8 w-8 text-amber-500" />
                 <div className="font-display mt-4 text-3xl font-bold text-white">2×</div>
                 <p className="mt-2 text-sm text-slate-400">{a.highlights.msme}</p>
               </Card>
             </Reveal>
             <Reveal delay={0.16}>
-              <Card className="text-center">
+              <Card className="h-full text-center">
                 <Award className="mx-auto h-8 w-8 text-amber-500" />
                 <div className="font-display mt-4 text-3xl font-bold text-white">{a.items.length}</div>
                 <p className="mt-2 text-sm text-slate-400">{a.highlights.total}</p>

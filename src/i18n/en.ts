@@ -37,11 +37,11 @@ export const en = {
     next: 'Next',
   },
   home: {
-    activeBadge: 'Active at Tata Steel Kalinganagar (Running)',
+    activeBadge: 'Active at Tata Steel Kalinganagar & Jindal Steel Angul (Running)',
     heroWords: ['We', 'build', 'steel', 'plants', 'that', 'last', 'generations'],
     heroHighlightWords: ['steel', 'plants'],
     heroSub:
-      'M/s Shree Jagannath Construction — engineers and contractors. From blast furnace erection to pellet plant fabrication, we deliver precision structural work across India\'s leading integrated steel plants.',
+      'M/s Shree Jagannath Construction — engineers and contractors. From blast furnace erection to pellet plant fabrication, we deliver precise structural work across India\'s leading integrated steel plants.',
     viewProjects: 'View our projects',
     requestQuote: 'Request a quote',
     stats: [
@@ -63,7 +63,7 @@ export const en = {
     },
     projects: {
       eyebrow: 'Current work',
-      title: 'Tata Steel Kalinganagar — Phase II',
+      title: 'Tata Steel Kalinganagar & Jindal Steel Angul',
       fullHistory: 'Full project history',
     },
     gallery: {
@@ -78,7 +78,7 @@ export const en = {
         'Recognised by Tata Steel for safety compliance — a non-negotiable standard across every site we operate.',
       msmeTitle: 'Award-winning MSME',
       msmeDesc:
-        'India 5000 Best MSME Awards winner in 2024 and 2026 — excellence in heavy structural fabrication and erection.',
+        'India 5000 Best MSME Awards winner in 2024 and 2026 — recognised for quality, excellence and customer satisfaction.',
       workforceTitle: '800+ skilled workforce',
       workforceDesc:
         '350+ at TSK & JSP Angul, 450+ under L&T — technicians with 15+ years average experience in steel plant erection.',
@@ -119,7 +119,7 @@ export const en = {
     quotes: [
       { quote: 'Certificate of Appreciation for outstanding contribution to TSK Phase-II Expansion Project.', source: 'Tata Steel', year: '2025' },
       { quote: 'Best Safety Compliance Business Partner — Service Category.', source: 'Tata Steel', year: '2024' },
-      { quote: 'India 5000 Best MSME Awards — Winner for heavy structural fabrication and erection.', source: 'India 5000', year: '2026' },
+      { quote: 'Excellence Award for Heavy Structural Fabrication & Erection.', source: 'National Achievers Recognition Forum', year: '2026' },
     ],
   },
   resourceHub: {
@@ -157,8 +157,9 @@ export const en = {
     milestones: 'Milestones',
     leadership: 'Leadership',
     leaders: [
-      { name: 'Mr. Y Narayan Rao', role: 'Founder', bio: 'Started Balaji Construction in 1992. A veteran in steel plant construction with decades of experience across major integrated steel plants in India.' },
+      { name: 'Mr. Y Narayan Rao', role: 'Founder', bio: 'Founded Balaji Construction in 1992 and led the business for more than three decades, until June 2025. A veteran of steel plant construction across major integrated steel plants in India.' },
       { name: 'Mr. Shankar Rao', role: 'Director', bio: 'Joined in 2016 to form Shree Jagannath Construction — combining legacy expertise with modern technology and ambitious growth in steel infrastructure.' },
+      { name: 'Ms. Nisha Choudhary', role: 'Director', bio: 'Joined Shree Jagannath Construction as Director in June 2025.' },
     ],
     timeline: [
       { year: '1992', title: 'Balaji Construction founded', detail: 'Mr. Y Narayan Rao establishes the firm in Jamshedpur steel-plant ecosystem.' },
@@ -166,6 +167,8 @@ export const en = {
       { year: '2016', title: 'Shree Jagannath Construction', detail: 'Shankar Rao joins — new entity focused on new-age steel plant infrastructure.' },
       { year: '2016–2020', title: 'Tata Steel Kalinganagar Phase-I', detail: 'BF, SMS, HSM, BPP, coke plant, sinter plant — Duburi site completed.' },
       { year: '2020–2026', title: 'TSK Phase-II Expansion', detail: 'CRM, Pellet Plant and BF-2 — ongoing major structural erection (600 MT single job).' },
+      { year: 'June 2025', title: 'Founder steps down', detail: 'Mr. Y Narayan Rao steps down after more than three decades in steel plant construction.' },
+      { year: 'July 2025', title: 'Nisha Choudhary joins', detail: 'Ms. Nisha Choudhary joins the leadership team as Director.' },
       { year: 'Today', title: 'Active operations', detail: '350+ workers at TSK & JSP Angul; 450+ under L&T at various locations.' },
     ],
   },
@@ -184,7 +187,7 @@ export const en = {
       { title: 'Manpower Supply', desc: 'Skilled and unskilled workforce deployment — fitters, welders, riggers, supervisors and safety stewards.' },
       { title: 'Maintenance & Shutdowns', desc: 'Regular field maintenance and planned shutdown jobs to extend plant life and operational reliability.' },
       { title: 'General Order Supply', desc: 'Procurement and supply support aligned to project schedules and client specifications.' },
-      { title: 'Safety & Quality', desc: 'Strict adherence to site safety protocols — 4-Star Safety rating from Tata Steel.' },
+      { title: 'Safety & Quality', desc: 'ISO 45001:2018 certified occupational health and safety management, with a 4-Star Safety rating from Tata Steel.' },
     ],
     plantAreas: ['Blast Furnace (BF)', 'COBP', 'Sinter Plant', 'RMHS', 'SMS', 'CEPT', 'Pellet Plant', 'HSM / CRM'],
   },
@@ -194,7 +197,7 @@ export const en = {
       title: "Projects across India's steel heartland",
       desc: 'From Tata Steel Jamshedpur to Kalinganagar Phase-II — three decades of fabrication and erection at every major integrated steel plant.',
     },
-    ongoing: { eyebrow: 'Ongoing', title: 'Active at Tata Steel Kalinganagar' },
+    ongoing: { eyebrow: 'Ongoing', title: 'Active at Tata Steel Kalinganagar & Jindal Steel Angul' },
     phase2: {
       eyebrow: 'TSK Phase-II',
       title: 'Major erection jobs (2020–2026)',
@@ -208,11 +211,14 @@ export const en = {
     gallery: { eyebrow: 'Gallery', title: 'Site photography' },
     legacy: { eyebrow: 'Track record', title: 'Completed projects' },
     status: { completed: 'Completed', running: 'Running' },
+    // Same order as activeProjects in data/company.ts (tonnage is read by index).
     active: [
-      { area: 'CETP', scope: 'Building erection & fabrication, crane guider and rail alignment', progress: '80% complete' },
-      { area: 'PC#4 & PC#5 — RMBS', scope: 'GR-23, GR-3, TR-3, TW-1 and CJH#16 fabrication, erection & alignment', progress: '100% complete' },
-      { area: 'SJH#7 — RMHS', scope: 'Slag circuit junction house, SRC#5, GR-1, wagon tippler control room', progress: 'Completed' },
-      { area: 'HSM', scope: 'Side runner, sheeting post, wind girder, staircase, control room, shutter gate', progress: '100% complete' },
+      { area: 'CETP', location: 'Tata Steel Kalinganagar', scope: 'Building erection & fabrication, crane guider and rail alignment', progress: '80% complete' },
+      { area: 'PC#4 & PC#5 — RMBS', location: 'Tata Steel Kalinganagar', scope: 'GR-23, GR-3, TR-3, TW-1 and CJH#16 fabrication, erection & alignment', progress: '100% complete' },
+      { area: 'SJH#7 — RMHS', location: 'Tata Steel Kalinganagar', scope: 'Slag circuit junction house, SRC#5, GR-1, wagon tippler control room', progress: 'Completed' },
+      { area: 'HSM', location: 'Tata Steel Kalinganagar', scope: 'Side runner, sheeting post, wind girder, staircase, control room, shutter gate', progress: '100% complete' },
+      { area: 'Pellet Plant Maintenance', location: 'Jindal Steel Angul', scope: 'Mechanical maintenance of pellet plant equipment', progress: 'Ongoing' },
+      { area: 'Field Maintenance', location: 'Jindal Steel Angul', scope: 'Regular field maintenance across running plant areas', progress: 'Ongoing' },
     ],
     legacyItems: [
       { location: 'Tata Steel, Jamshedpur', scope: 'HSM, Sinter (SP1–SP4), LD#2/3, Pellet Plant, CRM, Furnaces E–I' },
@@ -291,18 +297,20 @@ export const en = {
       total: 'Total recognitions listed',
     },
     certificates: { eyebrow: 'Certificates', title: 'Award documents' },
+    // Years and organisers checked against the certificates and trophy plates (Nov 2026).
+    // India 500 CEO Awards is an India 5000 award (2024); NARF's CEO award is "CEO of the Year" (2025).
     items: [
       { year: '2024', title: '4-Star Safety Rating', org: 'Tata Steel' },
       { year: '2024', title: 'India 5000 Best MSME Awards — Winner', org: 'India 5000' },
+      { year: '2024', title: 'India 500 CEO Awards — Winner', org: 'India 5000' },
       { year: '2024', title: 'Certificate of Appreciation — Best Safety Compliance Business Partner', org: 'Tata Steel (Service Category)' },
       { year: '2024', title: 'Vendors Conclave — Token of Appreciation', org: 'Tata Steel Kalinganagar' },
-      { year: '2025', title: 'Universal Global Excellence Award — Winner', org: 'Universal Global' },
+      { year: '2025', title: 'Universal Global Excellence Award — Winner', org: 'UGE Awards (Divas Entertainment)' },
       { year: '2025', title: 'Rashtriya Udyog Ratan Award — Winner', org: 'National Achievers Recognition Forum' },
-      { year: '2025', title: 'India 500 CEO Awards — Winner', org: 'National Achievers Recognition Forum' },
+      { year: '2025', title: 'CEO of the Year Award', org: 'National Achievers Recognition Forum' },
       { year: '2025', title: 'Certificate of Appreciation — TSK PH-II Expansion', org: 'Tata Steel' },
       { year: '2026', title: 'Excellence Award — Heavy Structural Fabrication & Erection', org: 'National Achievers Recognition Forum' },
       { year: '2026', title: 'India 5000 Best MSME Awards — Winner', org: 'India 5000' },
-      { year: '2026', title: 'India 500 CEO Awards — Winner', org: 'National Achievers Recognition Forum' },
     ],
   },
   contact: {
@@ -412,6 +420,12 @@ export const en = {
       title: 'Want early access for your workforce?',
       desc: 'We\'re building this portal alongside the SJC ResourceHub platform. Register interest to pilot at Tata Steel Kalinganagar.',
     },
+  },
+  iso: {
+    name: 'ISO 45001:2018',
+    badge: 'ISO 45001:2018 certified',
+    system: 'Occupational Health & Safety Management System',
+    scope: 'Certified for mechanical maintenance and project execution services for steel plant equipment.',
   },
   notFound: {
     eyebrow: 'Error 404',

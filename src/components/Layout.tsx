@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
-import { Menu, X, Mail, MapPin, Phone, ArrowUpRight } from 'lucide-react'
+import { Menu, X, Mail, MapPin, Phone, ArrowUpRight, ShieldCheck } from 'lucide-react'
 import clsx from 'clsx'
 import { company } from '../data/company'
 import { pages } from '../data/seo'
@@ -100,13 +100,14 @@ export function Layout() {
           {/* Between lg and xl the menu button shows too: keep these buttons beside it on the right. */}
           <div className="hidden items-center gap-2 lg:ml-auto lg:mr-3 lg:flex xl:mx-0">
             <LanguageSwitcher compact />
-            <a
-              href={`mailto:${company.email}`}
+            {/* Links to the contact page: a mailto: link does nothing on computers without a mail app. */}
+            <Link
+              to="/contact"
               className="inline-flex items-center gap-2 rounded-full bg-amber-500 px-4 py-2.5 text-sm font-semibold text-steel-950 transition hover:bg-amber-400 hover:shadow-[0_0_24px_rgba(245,158,11,0.3)]"
             >
               {t.common.getInTouch}
               <ArrowUpRight className="h-4 w-4" />
-            </a>
+            </Link>
           </div>
 
           <button
@@ -196,7 +197,11 @@ export function Layout() {
               <p className="mt-4 max-w-md text-sm leading-relaxed text-slate-400">
                 {company.description}
               </p>
-              <p className="mt-4 text-xs text-slate-500">GSTIN: {company.gstin}</p>
+              <p className="mt-4 inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-400">
+                <ShieldCheck className="h-3.5 w-3.5" />
+                {t.iso.badge} · {t.iso.system}
+              </p>
+              <p className="mt-3 text-xs text-slate-500">GSTIN: {company.gstin}</p>
             </div>
 
             <div>

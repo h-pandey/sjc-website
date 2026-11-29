@@ -20,14 +20,17 @@ export function ProjectsPage() {
           </Reveal>
           <div className="mt-12 grid gap-6 lg:grid-cols-2">
             {p.active.map((proj, i) => (
-              <Reveal key={proj.area} delay={i * 0.08}>
-                <Card>
+              <Reveal key={proj.area} delay={(i % 2) * 0.08}>
+                <Card className="h-full">
                   <div className="flex items-start justify-between gap-4">
                     <div>
                       <span className="rounded-full bg-amber-500/15 px-2.5 py-0.5 text-xs font-medium text-amber-400">
                         {proj.progress}
                       </span>
                       <h3 className="font-display mt-3 text-xl font-bold text-white">{proj.area}</h3>
+                      <p className="mt-1 text-xs font-semibold uppercase tracking-widest text-slate-500">
+                        {proj.location}
+                      </p>
                       <p className="mt-3 text-sm text-slate-400">{proj.scope}</p>
                     </div>
                   </div>

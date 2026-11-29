@@ -4,6 +4,7 @@ import {
   ArrowRight,
   ArrowUpRight,
   Shield,
+  ShieldCheck,
   Award,
   ChevronRight,
   Layers,
@@ -188,13 +189,13 @@ export function HomePage() {
           </Reveal>
           <div className="mt-16 grid gap-6 lg:grid-cols-2">
             {t.projects.active.map((p, i) => (
-              <Reveal key={p.area} delay={i * 0.1}>
-                <Card className="group relative overflow-hidden">
+              <Reveal key={p.area} delay={(i % 2) * 0.1}>
+                <Card className="group relative h-full overflow-hidden">
                   <div className="absolute -right-8 -top-8 h-32 w-32 rounded-full bg-amber-500/5 transition group-hover:bg-amber-500/10" />
                   <div className="flex items-start justify-between gap-4">
                     <div>
                       <span className="text-xs font-semibold uppercase tracking-widest text-amber-500">
-                        Tata Steel Kalinganagar
+                        {p.location}
                       </span>
                       <h3 className="font-display mt-2 text-xl font-bold text-white">{p.area}</h3>
                       <p className="mt-2 text-sm text-slate-400">{p.scope}</p>
@@ -250,8 +251,19 @@ export function HomePage() {
 
       <section className="border-t border-white/8 bg-steel-900/60 py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="grid gap-12 lg:grid-cols-3">
+          <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
             <Reveal>
+              <div className="flex items-start gap-4">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
+                  <ShieldCheck className="h-6 w-6" />
+                </div>
+                <div>
+                  <h3 className="font-display text-lg font-bold text-white">{t.iso.badge}</h3>
+                  <p className="mt-2 text-sm text-slate-400">{t.iso.system}</p>
+                </div>
+              </div>
+            </Reveal>
+            <Reveal delay={0.1}>
               <div className="flex items-start gap-4">
                 <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-amber-500/15 text-amber-500">
                   <Shield className="h-6 w-6" />

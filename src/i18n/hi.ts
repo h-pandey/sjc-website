@@ -39,24 +39,24 @@ export const hi: Translations = {
     next: 'अगला',
   },
   home: {
-    activeBadge: 'टाटा स्टील कलिंगनगर में सक्रिय (चल रहा है)',
+    activeBadge: 'टाटा स्टील कलिंगनगर और जिंदल स्टील अंगुल में सक्रिय (चल रहा है)',
     heroWords: ['हम', 'बनाते', 'हैं', 'इस्पात', 'संयंत्र', 'जो', 'पीढ़ियों', 'तक', 'चलें'],
     heroHighlightWords: ['इस्पात', 'संयंत्र'],
     heroSub:
-      'म/स श्री जगन्नाथ कंस्ट्रक्शन — इंजीनियर और ठेकेदार। ब्लास्ट फर्नेस इrection से पेलेट प्लांट फेब्रिकेशन तक, भारत के प्रमुख एकीकृत इस्पात संयंत्रों में सटीक संरचनात्मक कार्य।',
+      'म/स श्री जगन्नाथ कंस्ट्रक्शन — इंजीनियर और ठेकेदार। ब्लास्ट फर्नेस इरेक्शन से पेलेट प्लांट फेब्रिकेशन तक, भारत के प्रमुख एकीकृत इस्पात संयंत्रों में सटीक संरचनात्मक कार्य।',
     viewProjects: 'परियोजनाएं देखें',
     requestQuote: 'कोटेशन मांगें',
     stats: [
       { label: 'इस्पात संयंत्र अनुभव (वर्ष)' },
       { label: 'TSK और JSP अंगुल में कार्यकर्ता' },
       { label: 'L&T के तहत विभिन्न साइटों पर कार्यकर्ता' },
-      { label: 'सबसे बड़ा एकल संरचना इrection' },
+      { label: 'सबसे बड़ा एकल संरचना इरेक्शन' },
     ],
     clientsLabel: 'भारत के प्रमुख इस्पात उत्पादकों द्वारा विश्वसनीय',
     services: {
       eyebrow: 'हम क्या करते हैं',
       title: 'एंड-टू-एंड इस्पात संयंत्र निष्पादन',
-      desc: 'फेब्रिकेशन, इrection, पाइपिंग, उपकरण और manpower — एकीकृत इस्पात संयंत्र के हर प्रमुख क्षेत्र में।',
+      desc: 'फेब्रिकेशन, इरेक्शन, पाइपिंग, उपकरण और manpower — एकीकृत इस्पात संयंत्र के हर प्रमुख क्षेत्र में।',
       allLink: 'सभी सेवाएं',
     },
     plant: {
@@ -65,20 +65,20 @@ export const hi: Translations = {
     },
     projects: {
       eyebrow: 'वर्तमान कार्य',
-      title: 'टाटा स्टील कलिंगनगर — चरण II',
+      title: 'टाटा स्टील कलिंगनगर और जिंदल स्टील अंगुल',
       fullHistory: 'पूर्ण परियोजना इतिहास',
     },
     gallery: {
       eyebrow: 'साइट पर',
       title: 'असली काम। असली इस्पात संयंत्र।',
-      desc: 'टाटा स्टील कलिंगनगर और हमारे पोर्टफोलियो की तस्वीरें — संरचनात्मक इrection, पाइपिंग, क्रेन लिफ्ट और सुरक्षा कार्यक्रम।',
+      desc: 'टाटा स्टील कलिंगनगर और हमारे पोर्टफोलियो की तस्वीरें — संरचनात्मक इरेक्शन, पाइपिंग, क्रेन लिफ्ट और सुरक्षा कार्यक्रम।',
       cta: 'पूर्ण परियोजना पोर्टफोलियो देखें',
     },
     trust: {
       safetyTitle: '4-स्टार सुरक्षा रेटिंग',
       safetyDesc: 'टाटा स्टील द्वारा सुरक्षा अनुपालन के लिए मान्यता — हर साइट पर अनिवार्य मानक।',
       msmeTitle: 'पुरस्कृत MSME',
-      msmeDesc: 'India 5000 Best MSME Awards 2024 और 2026 — भारी संरचनात्मक फेब्रिकेशन और इrection में उत्कृष्टता।',
+      msmeDesc: 'India 5000 Best MSME Awards 2024 और 2026 — गुणवत्ता, उत्कृष्टता और ग्राहक संतुष्टि के लिए सम्मानित।',
       workforceTitle: '800+ कुशल कार्यबल',
       workforceDesc: 'TSK और JSP अंगुल में 350+, L&T के तहत 450+ — औसत 15+ वर्ष अनुभव।',
     },
@@ -89,7 +89,7 @@ export const hi: Translations = {
     },
     cta: {
       title: 'अपनी अगली परियोजना पर चर्चा करें?',
-      desc: 'Manpower supply से 600 टन संरचना इrection तक — अपना scope बताएं, हम शीघ्र जवाब देंगे।',
+      desc: 'Manpower supply से 600 टन संरचना इरेक्शन तक — अपना scope बताएं, हम शीघ्र जवाब देंगे।',
     },
   },
   whyUs: {
@@ -99,7 +99,7 @@ export const hi: Translations = {
       { stat: '34+ वर्ष', title: 'इस्पात-संयंत्र मूल', desc: 'टाटा स्टील जमशेदपुर के भीतर जन्म — सामान्य ठेकेदार नहीं।' },
       { stat: '4-स्टार', title: 'सुरक्षा-प्रथम संस्कृति', desc: 'टाटा स्टील सुरक्षा रेटिंग, दैनिक toolbox talks और अग्नि सेवा कार्यक्रम।' },
       { stat: '800+', title: 'मांग पर पैमाना', desc: 'विस्तार या shutdown के लिए दिनों में सैकड़ों riggers, welders mobilise करें।' },
-      { stat: '600 MT', title: 'भारी लिफ्ट तैयार', desc: 'TSK Phase-II पर एकल संरचना इrection में सिद्ध क्षमता।' },
+      { stat: '600 MT', title: 'भारी लिफ्ट तैयार', desc: 'TSK Phase-II पर एकल संरचना इरेक्शन में सिद्ध क्षमता।' },
     ],
   },
   process: {
@@ -118,7 +118,7 @@ export const hi: Translations = {
     quotes: [
       { quote: 'TSK Phase-II Expansion Project में उत्कृष्ट योगदान के लिए प्रशंसा पत्र।', source: 'Tata Steel', year: '2025' },
       { quote: 'Best Safety Compliance Business Partner — Service Category।', source: 'Tata Steel', year: '2024' },
-      { quote: 'India 5000 Best MSME Awards — भारी संरचनात्मक fabrication और erection में विजेता।', source: 'India 5000', year: '2026' },
+      { quote: 'भारी संरचनात्मक fabrication और erection के लिए Excellence Award।', source: 'National Achievers Recognition Forum', year: '2026' },
     ],
   },
   resourceHub: {
@@ -154,8 +154,9 @@ export const hi: Translations = {
     milestones: 'Milestones',
     leadership: 'Leadership',
     leaders: [
-      { name: 'श्री Y नारायण राव', role: 'Founder', bio: '1992 में Balaji Construction शुरू की। Steel plant construction में veteran।' },
+      { name: 'श्री Y नारायण राव', role: 'Founder', bio: '1992 में Balaji Construction की स्थापना की और जून 2025 तक तीन दशकों से अधिक समय तक व्यवसाय का नेतृत्व किया। Steel plant construction में veteran।' },
       { name: 'श्री शंकर राव', role: 'Director', bio: '2016 में Shree Jagannath Construction — legacy expertise और modern technology।' },
+      { name: 'सुश्री निशा चौधरी', role: 'Director', bio: 'जून 2025 में Director के रूप में Shree Jagannath Construction से जुड़ीं।' },
     ],
     timeline: [
       { year: '1992', title: 'Balaji Construction founded', detail: 'श्री Y नारायण राव Jamshedpur ecosystem में firm स्थापित करते हैं।' },
@@ -163,6 +164,8 @@ export const hi: Translations = {
       { year: '2016', title: 'Shree Jagannath Construction', detail: 'शंकर राव join — new-age steel plant infrastructure focus।' },
       { year: '2016–2020', title: 'Tata Steel Kalinganagar Phase-I', detail: 'BF, SMS, HSM, BPP, coke plant, sinter — Duburi completed।' },
       { year: '2020–2026', title: 'TSK Phase-II Expansion', detail: 'CRM, Pellet Plant, BF-2 — ongoing (600 MT single job)।' },
+      { year: 'जून 2025', title: 'संस्थापक ने पद छोड़ा', detail: 'तीन दशकों से अधिक समय के बाद श्री Y नारायण राव ने पद छोड़ा।' },
+      { year: 'जुलाई 2025', title: 'निशा चौधरी जुड़ीं', detail: 'सुश्री निशा चौधरी Director के रूप में leadership team से जुड़ीं।' },
       { year: 'आज', title: 'Active operations', detail: 'TSK और JSP Angul में 350+; L&T के तहत 450+ workers।' },
     ],
   },
@@ -181,7 +184,7 @@ export const hi: Translations = {
       { title: 'Manpower Supply', desc: 'Fitters, welders, riggers, supervisors, safety stewards — skilled और unskilled workforce।' },
       { title: 'Maintenance & Shutdowns', desc: 'Regular field maintenance और planned shutdown jobs।' },
       { title: 'General Order Supply', desc: 'Project schedules और client specifications के अनुसार procurement support।' },
-      { title: 'Safety & Quality', desc: 'Strict site safety protocols — Tata Steel से 4-Star Safety rating।' },
+      { title: 'Safety & Quality', desc: 'ISO 45001:2018 प्रमाणित occupational health और safety management, साथ ही Tata Steel से 4-Star Safety rating।' },
     ],
     plantAreas: ['Blast Furnace (BF)', 'COBP', 'Sinter Plant', 'RMHS', 'SMS', 'CEPT', 'Pellet Plant', 'HSM / CRM'],
   },
@@ -191,7 +194,7 @@ export const hi: Translations = {
       title: 'भारत के steel heartland में projects',
       desc: 'Tata Steel Jamshedpur से Kalinganagar Phase-II — तीन दशकों का fabrication और erection।',
     },
-    ongoing: { eyebrow: 'Ongoing', title: 'Tata Steel Kalinganagar में active' },
+    ongoing: { eyebrow: 'Ongoing', title: 'Tata Steel Kalinganagar और Jindal Steel Angul में active' },
     phase2: {
       eyebrow: 'TSK Phase-II',
       title: 'Major erection jobs (2020–2026)',
@@ -206,10 +209,12 @@ export const hi: Translations = {
     legacy: { eyebrow: 'Track record', title: 'Completed projects' },
     status: { completed: 'Completed', running: 'Running' },
     active: [
-      { area: 'CETP', scope: 'Building erection & fabrication, crane guider and rail alignment', progress: '80% complete' },
-      { area: 'PC#4 & PC#5 — RMBS', scope: 'GR-23, GR-3, TR-3, TW-1 and CJH#16 fabrication, erection & alignment', progress: '100% complete' },
-      { area: 'SJH#7 — RMHS', scope: 'Slag circuit junction house, SRC#5, GR-1, wagon tippler control room', progress: 'Completed' },
-      { area: 'HSM', scope: 'Side runner, sheeting post, wind girder, staircase, control room, shutter gate', progress: '100% complete' },
+      { area: 'CETP', location: 'Tata Steel Kalinganagar', scope: 'Building erection & fabrication, crane guider and rail alignment', progress: '80% complete' },
+      { area: 'PC#4 & PC#5 — RMBS', location: 'Tata Steel Kalinganagar', scope: 'GR-23, GR-3, TR-3, TW-1 and CJH#16 fabrication, erection & alignment', progress: '100% complete' },
+      { area: 'SJH#7 — RMHS', location: 'Tata Steel Kalinganagar', scope: 'Slag circuit junction house, SRC#5, GR-1, wagon tippler control room', progress: 'Completed' },
+      { area: 'HSM', location: 'Tata Steel Kalinganagar', scope: 'Side runner, sheeting post, wind girder, staircase, control room, shutter gate', progress: '100% complete' },
+      { area: 'Pellet Plant Maintenance', location: 'Jindal Steel Angul', scope: 'Pellet plant equipment का mechanical maintenance', progress: 'Ongoing' },
+      { area: 'Field Maintenance', location: 'Jindal Steel Angul', scope: 'चालू plant areas में नियमित field maintenance', progress: 'Ongoing' },
     ],
     legacyItems: [
       { location: 'Tata Steel, Jamshedpur', scope: 'HSM, Sinter (SP1–SP4), LD#2/3, Pellet Plant, CRM, Furnaces E–I' },
@@ -291,15 +296,15 @@ export const hi: Translations = {
     items: [
       { year: '2024', title: '4-Star Safety Rating', org: 'Tata Steel' },
       { year: '2024', title: 'India 5000 Best MSME Awards — Winner', org: 'India 5000' },
+      { year: '2024', title: 'India 500 CEO Awards — Winner', org: 'India 5000' },
       { year: '2024', title: 'Certificate of Appreciation — Best Safety Compliance Business Partner', org: 'Tata Steel (Service Category)' },
       { year: '2024', title: 'Vendors Conclave — Token of Appreciation', org: 'Tata Steel Kalinganagar' },
-      { year: '2025', title: 'Universal Global Excellence Award — Winner', org: 'Universal Global' },
+      { year: '2025', title: 'Universal Global Excellence Award — Winner', org: 'UGE Awards (Divas Entertainment)' },
       { year: '2025', title: 'Rashtriya Udyog Ratan Award — Winner', org: 'National Achievers Recognition Forum' },
-      { year: '2025', title: 'India 500 CEO Awards — Winner', org: 'National Achievers Recognition Forum' },
+      { year: '2025', title: 'CEO of the Year Award', org: 'National Achievers Recognition Forum' },
       { year: '2025', title: 'Certificate of Appreciation — TSK PH-II Expansion', org: 'Tata Steel' },
       { year: '2026', title: 'Excellence Award — Heavy Structural Fabrication & Erection', org: 'National Achievers Recognition Forum' },
       { year: '2026', title: 'India 5000 Best MSME Awards — Winner', org: 'India 5000' },
-      { year: '2026', title: 'India 500 CEO Awards — Winner', org: 'National Achievers Recognition Forum' },
     ],
   },
   contact: {
@@ -409,6 +414,12 @@ export const hi: Translations = {
       title: 'Workforce के लिए early access चाहिए?',
       desc: 'SJC ResourceHub के साथ यह portal build हो रहा है। Tata Steel Kalinganagar पर pilot के लिए interest register करें।',
     },
+  },
+  iso: {
+    name: 'ISO 45001:2018',
+    badge: 'ISO 45001:2018 प्रमाणित',
+    system: 'व्यावसायिक स्वास्थ्य एवं सुरक्षा प्रबंधन प्रणाली',
+    scope: 'इस्पात संयंत्र उपकरणों के लिए mechanical maintenance और project execution सेवाओं हेतु प्रमाणित।',
   },
   notFound: {
     eyebrow: 'त्रुटि 404',
