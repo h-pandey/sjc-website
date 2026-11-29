@@ -104,10 +104,10 @@ export function AboutPage() {
               {a.leadership}
             </h2>
           </Reveal>
-          <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:mx-auto lg:max-w-4xl">
+          <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:mx-auto lg:max-w-6xl lg:grid-cols-3">
             {a.leaders.map((person, i) => (
               <Reveal key={person.name} delay={i * 0.1}>
-                <Card className="text-center">
+                <Card className="h-full text-center">
                   <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-gradient-to-br from-amber-500/30 to-amber-600/10 font-display text-2xl font-bold text-amber-400">
                     {person.name.split(' ').slice(-1)[0][0]}
                   </div>

@@ -23,6 +23,19 @@ const icons: LucideIcon[] = [
   ShieldCheck,
 ]
 
+// One of SJC's own site photos per service, in the same order as services.items.
+// (The client's stock illustrations carried alamy/shutterstock watermarks, so they are not used.)
+const images = [
+  '/gallery/image13.jpeg', // Structural Fabrication
+  '/gallery/column-erection.jpg', // Erection & Alignment
+  '/gallery/image12.jpeg', // Pipelines & Ducting
+  '/gallery/image11.jpeg', // Equipment Erection
+  '/gallery/image23.jpeg', // Manpower Supply
+  '/gallery/erection-work-sms-site.jpg', // Maintenance & Shutdowns
+  '/gallery/image9.jpeg', // General Order Supply
+  '/gallery/image14.jpeg', // Safety & Quality
+]
+
 export function ServicesPage() {
   const { t } = useI18n()
   const s = t.services
@@ -33,30 +46,29 @@ export function ServicesPage() {
 
       <section className="pb-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          {/* One featured card spanning two rows: 8 cards fill exactly three rows of three on desktop. */}
-          <div className="grid gap-4 sm:grid-cols-2 lg:auto-rows-fr lg:grid-cols-3">
+          {/* 8 cards, each with a photo: 2 rows of 4 on wide screens, 2 per row below that. */}
+          <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
             {s.items.map((item, i) => {
               const Icon = icons[i] ?? Layers
-              const featured = i === 0
               return (
-                <Reveal key={item.title} delay={i * 0.06} className={featured ? 'lg:row-span-2' : undefined}>
-                  <Card className="group flex h-full flex-col">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-500/15 text-amber-500 transition group-hover:scale-110">
-                      <Icon className="h-6 w-6" />
-                    </div>
-                    <h3 className="font-display mt-4 text-xl font-bold text-white">{item.title}</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-slate-400">{item.desc}</p>
-                    {featured && (
-                      <div className="mt-auto pt-6">
-                        <div className="overflow-hidden rounded-xl border border-white/8">
-                          <img
-                            src="/gallery/image12.jpeg"
-                            alt=""
-                            className="aspect-video w-full object-cover transition duration-500 group-hover:scale-105"
-                          />
-                        </div>
+                <Reveal key={item.title} delay={(i % 4) * 0.06}>
+                  <Card className="group flex h-full flex-col overflow-hidden">
+                    <div className="relative -mx-6 -mt-6 mb-5 aspect-[4/3] overflow-hidden bg-steel-800">
+                      {images[i] && (
+                        <img
+                          src={images[i]}
+                          alt=""
+                          loading="lazy"
+                          className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+                        />
+                      )}
+                      <div className="absolute inset-0 bg-gradient-to-t from-steel-950/80 via-transparent to-transparent" />
+                      <div className="absolute bottom-4 left-4 flex h-11 w-11 items-center justify-center rounded-xl bg-steel-950/80 text-amber-500 ring-1 ring-white/10 backdrop-blur">
+                        <Icon className="h-5 w-5" />
                       </div>
-                    )}
+                    </div>
+                    <h3 className="font-display text-xl font-bold text-white">{item.title}</h3>
+                    <p className="mt-3 text-sm leading-relaxed text-slate-400">{item.desc}</p>
                   </Card>
                 </Reveal>
               )

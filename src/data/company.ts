@@ -4,14 +4,14 @@ export const company = {
   description:
     'Fabrication, erection, heavy structural, pipelines, equipment, general order supply, manpower supply and maintenance works for integrated steel plants.',
   gstin: '21ACZFS0543D1Z7',
-  email: 'sjcon.33@gmail.com',
+  email: 'contact@sjcprojects.in',
   phone: '+91 890 500 5000',
   phoneHref: 'tel:+918905005000',
   location: 'Jajpur Road, Jajpur, Odisha 755019, India',
   address: 'Jajpur Road, Jajpur, Odisha 755019',
   foundedBalaji: 1992,
   foundedSjc: 2016,
-  activeSite: 'Tata Steel Kalinganagar (Running)',
+  activeSite: 'Tata Steel Kalinganagar & Jindal Steel Angul (Running)',
 } as const
 
 export const stats = [
@@ -169,6 +169,20 @@ export const activeProjects = [
     scope: 'Side runner, sheeting post, wind girder, staircase, control room, shutter gate',
     tonnage: '~150 MT',
     progress: '100% complete',
+  },
+  {
+    area: 'Pellet Plant Maintenance',
+    location: 'Jindal Steel Angul',
+    scope: 'Mechanical maintenance of pellet plant equipment',
+    tonnage: '—',
+    progress: 'Ongoing',
+  },
+  {
+    area: 'Field Maintenance',
+    location: 'Jindal Steel Angul',
+    scope: 'Regular field maintenance across running plant areas',
+    tonnage: '—',
+    progress: 'Ongoing',
   },
 ] as const
 
