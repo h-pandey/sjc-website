@@ -12,38 +12,38 @@ export function AwardsPage() {
 
   return (
     <>
-      <PageHero eyebrow={a.hero.eyebrow} title={a.hero.title} description={a.hero.desc} />
+      <PageHero eyebrow={a.hero.eyebrow} title={a.hero.title} description={a.hero.desc} image="/awards/narf-excellence-award-2026.jpg" />
 
       <section className="pb-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="mb-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             <Reveal>
               <Card className="h-full text-center">
-                <ShieldCheck className="mx-auto h-8 w-8 text-emerald-400" />
-                <div className="font-display mt-4 text-2xl font-bold text-white">{t.iso.name}</div>
-                <p className="mt-2 text-sm text-slate-400">{t.iso.system}</p>
-                <p className="mt-2 text-xs text-slate-500">{t.iso.scope}</p>
+                <ShieldCheck className="mx-auto h-8 w-8 text-emerald-700" />
+                <div className="font-display mt-4 text-2xl font-bold text-ink">{t.iso.name}</div>
+                <p className="mt-2 text-sm text-ink-2">{t.iso.system}</p>
+                <p className="mt-2 text-xs text-ink-2">{t.iso.scope}</p>
               </Card>
             </Reveal>
             <Reveal>
               <Card className="h-full text-center">
-                <Star className="mx-auto h-8 w-8 text-amber-500" />
-                <div className="font-display mt-4 text-3xl font-bold text-white">4-Star</div>
-                <p className="mt-2 text-sm text-slate-400">{a.highlights.safety}</p>
+                <Star className="mx-auto h-8 w-8 text-amber-700" />
+                <div className="font-display mt-4 text-3xl font-bold text-ink">4-Star</div>
+                <p className="mt-2 text-sm text-ink-2">{a.highlights.safety}</p>
               </Card>
             </Reveal>
             <Reveal delay={0.08}>
               <Card className="h-full text-center">
-                <Trophy className="mx-auto h-8 w-8 text-amber-500" />
-                <div className="font-display mt-4 text-3xl font-bold text-white">2×</div>
-                <p className="mt-2 text-sm text-slate-400">{a.highlights.msme}</p>
+                <Trophy className="mx-auto h-8 w-8 text-amber-700" />
+                <div className="font-display mt-4 text-3xl font-bold text-ink">2×</div>
+                <p className="mt-2 text-sm text-ink-2">{a.highlights.msme}</p>
               </Card>
             </Reveal>
             <Reveal delay={0.16}>
               <Card className="h-full text-center">
-                <Award className="mx-auto h-8 w-8 text-amber-500" />
-                <div className="font-display mt-4 text-3xl font-bold text-white">{a.items.length}</div>
-                <p className="mt-2 text-sm text-slate-400">{a.highlights.total}</p>
+                <Award className="mx-auto h-8 w-8 text-amber-700" />
+                <div className="font-display mt-4 text-3xl font-bold text-ink">{a.items.length}</div>
+                <p className="mt-2 text-sm text-ink-2">{a.highlights.total}</p>
               </Card>
             </Reveal>
           </div>
@@ -67,7 +67,7 @@ export function AwardsPage() {
           {years.map((year) => (
             <div key={year} className="mb-16">
               <Reveal>
-                <h2 className="font-display mb-8 text-2xl font-bold text-amber-500">{year}</h2>
+                <h2 className="font-display mb-8 text-2xl font-bold text-amber-700">{year}</h2>
               </Reveal>
               <div className="grid gap-4 sm:grid-cols-2">
                 {a.items
@@ -76,11 +76,11 @@ export function AwardsPage() {
                     <Reveal key={item.title} delay={i * 0.06}>
                       <Card className="flex items-start gap-4">
                         <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-amber-500/15">
-                          <Award className="h-5 w-5 text-amber-500" />
+                          <Award className="h-5 w-5 text-amber-700" />
                         </div>
                         <div>
-                          <h3 className="font-semibold text-white">{item.title}</h3>
-                          <p className="mt-1 text-sm text-slate-500">{item.org}</p>
+                          <h3 className="font-semibold text-ink">{item.title}</h3>
+                          <p className="mt-1 text-sm text-ink-2">{item.org}</p>
                         </div>
                       </Card>
                     </Reveal>

@@ -26,13 +26,13 @@ export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
         type="button"
         onClick={() => setOpen((v) => !v)}
         className={clsx(
-          'inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 text-sm font-medium text-slate-300 transition hover:border-amber-500/30 hover:bg-white/10 hover:text-white',
+          'inline-flex items-center gap-2 rounded-full border border-edge bg-white/70 text-sm font-medium text-ink transition hover:border-amber-500 hover:bg-white',
           compact ? 'px-3 py-2' : 'px-4 py-2.5',
         )}
         aria-label="Change language"
         aria-expanded={open}
       >
-        <Globe className="h-4 w-4 shrink-0 text-amber-500" />
+        <Globe className="h-4 w-4 shrink-0 text-amber-700" />
         <span className={compact ? 'hidden sm:inline' : ''}>{current.native}</span>
       </button>
 
@@ -43,7 +43,7 @@ export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 8, scale: 0.96 }}
             transition={{ duration: 0.15 }}
-            className="absolute right-0 top-full z-50 mt-2 min-w-[160px] overflow-hidden rounded-xl border border-white/10 bg-steel-900/95 py-1 shadow-xl backdrop-blur-xl"
+            className="absolute right-0 top-full z-50 mt-2 min-w-[160px] overflow-hidden rounded-xl border border-edge bg-white py-1 shadow-float"
           >
             {locales.map((item) => (
               <button
@@ -54,14 +54,14 @@ export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
                   setOpen(false)
                 }}
                 className={clsx(
-                  'flex w-full items-center justify-between gap-3 px-4 py-2.5 text-left text-sm transition hover:bg-white/5',
-                  locale === item.code ? 'text-amber-400' : 'text-slate-300',
+                  'flex w-full items-center justify-between gap-3 px-4 py-2.5 text-left text-sm transition hover:bg-sand',
+                  locale === item.code ? 'text-amber-700' : 'text-ink',
                 )}
               >
                 <span>
                   <span className="font-medium">{item.native}</span>
                   {item.code !== 'en' && (
-                    <span className="ml-2 text-xs text-slate-500">{item.label}</span>
+                    <span className="ml-2 text-xs text-ink-2">{item.label}</span>
                   )}
                 </span>
                 {locale === item.code && <Check className="h-4 w-4 shrink-0" />}

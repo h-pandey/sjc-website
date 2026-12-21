@@ -63,24 +63,24 @@ export function GalleryPage() {
           className="absolute inset-0 bg-cover bg-center"
           style={{ backgroundImage: "url('/gallery/image12.jpeg')" }}
         />
-        <div className="absolute inset-0 bg-steel-950/88" />
+        <div className="absolute inset-0 bg-sand/90" />
         <div className="absolute inset-0 grid-overlay opacity-40" />
         <div className="relative mx-auto max-w-7xl px-6 lg:px-8">
           <Reveal>
-            <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-amber-500">
+            <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-amber-700">
               <span className="h-px w-8 bg-amber-500/60" />
               {t.gallery.hero.eyebrow}
             </span>
-            <h1 className="font-display mt-4 max-w-3xl text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
+            <h1 className="font-display mt-4 max-w-3xl text-[clamp(2.3rem,4.4vw,3.9rem)] font-extrabold leading-[1.04] text-ink">
               {t.gallery.hero.title}
             </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-400">
+            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ink-2">
               {t.gallery.hero.desc}
             </p>
           </Reveal>
 
           <Reveal delay={0.15}>
-            <div className="mt-12 grid grid-cols-2 gap-6 border-t border-white/10 pt-10 sm:grid-cols-4">
+            <div className="mt-12 grid grid-cols-2 gap-6 border-t border-edge pt-10 sm:grid-cols-4">
               <StatCounter value={allItems.length} label={t.gallery.stats.photos} />
               <StatCounter
                 value={counts.project}
@@ -93,7 +93,7 @@ export function GalleryPage() {
         </div>
       </section>
 
-      <section className="sticky top-[60px] z-30 border-b border-white/8 bg-steel-950/90 backdrop-blur-xl">
+      <section className="sticky top-[60px] z-30 border-b border-edge bg-sand/90 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl gap-2 overflow-x-auto px-6 py-4 lg:px-8">
           {filters.map(({ key, label }) => {
             const Icon = filterIcons[key]
@@ -106,8 +106,8 @@ export function GalleryPage() {
                 className={clsx(
                   'inline-flex shrink-0 items-center gap-2 rounded-full px-4 py-2 text-sm font-medium transition',
                   active
-                    ? 'bg-amber-500 text-steel-950'
-                    : 'border border-white/10 text-slate-400 hover:border-amber-500/30 hover:text-white',
+                    ? 'bg-amber-500 text-ink'
+                    : 'border border-edge text-ink-2 hover:border-amber-500 hover:text-ink',
                 )}
               >
                 <Icon className="h-4 w-4" />
@@ -115,7 +115,7 @@ export function GalleryPage() {
                 <span
                   className={clsx(
                     'rounded-full px-1.5 py-0.5 text-[10px] font-bold',
-                    active ? 'bg-steel-950/20 text-steel-950' : 'bg-white/10 text-slate-500',
+                    active ? 'bg-ink/20 text-ink' : 'bg-sand-2 text-ink-2',
                   )}
                 >
                   {counts[key]}
@@ -129,7 +129,7 @@ export function GalleryPage() {
       <section className="py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           {filtered.length === 0 ? (
-            <p className="py-20 text-center text-slate-500">{t.gallery.empty}</p>
+            <p className="py-20 text-center text-ink-2">{t.gallery.empty}</p>
           ) : (
             <motion.div
               key={filter}

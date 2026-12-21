@@ -40,12 +40,10 @@ export const or: Translations = {
   },
   home: {
     activeBadge: 'ଟାଟା ଷ୍ଟିଲ୍ କଲିଙ୍ଗନଗର ଏବଂ ଜିନ୍ଦଲ ଷ୍ଟିଲ୍ ଅଙ୍ଗୁଳରେ ସକ୍ରିୟ (ଚାଲିଛି)',
-    heroWords: ['ଆମେ', 'ନିର୍ମାଣ', 'କରୁ', 'ଷ୍ଟିଲ୍', 'ପ୍ଲାଣ୍ଟ', 'ଯାହା', 'ପିଁତି', 'ପର୍ଯ୍ୟନ୍ତ', 'ଟିକି'],
-    heroHighlightWords: ['ଷ୍ଟିଲ୍', 'ପ୍ଲାଣ୍ଟ'],
-    heroSub:
-      'ମ/ସ ଶ୍ରୀ ଜଗନ୍ନାଥ କନ୍ସ୍ଟ୍ରକ୍ସନ — ଇଞ୍ଜିନିୟର ଏବଂ ଠିକାଦାର। ବ୍ଲାଷ୍ଟ ଫର୍ନେସ୍ ଇରେକ୍ସନ୍ ରୁ ପେଲେଟ୍ ପ୍ଲାଣ୍ଟ ଫ୍ୟାବ୍ରିକେସନ୍ ପର୍ଯ୍ୟନ୍ତ, ଭାରତର ପ୍ରମୁଖ ଷ୍ଟିଲ୍ ପ୍ଲାଣ୍ଟରେ ସଠିକ୍ ଷ୍ଟ୍ରକ୍ଚରାଲ୍ କାମ।',
-    viewProjects: 'ପ୍ରକଳ୍ପ ଦେଖନ୍ତୁ',
-    requestQuote: 'କୋଟେସନ୍ ମାଗନ୍ତୁ',
+    heroTitle: "ଯେଉଁ ଷ୍ଟିଲ୍ ଉପରେ ଷ୍ଟିଲ୍ ପ୍ଲାଣ୍ଟ ଠିଆ ହୁଏ, ଆମେ ସେହି ଷ୍ଟିଲ୍ ଖଡ଼ା କରୁ।",
+    heroSub: "ଭାରତର ପ୍ରମୁଖ ଏକୀକୃତ ଷ୍ଟିଲ୍ ପ୍ଲାଣ୍ଟ ପାଇଁ କଲମ୍, କ୍ରେନ୍ ଗର୍ଡର, ରୁଫ୍ ଟ୍ରସ୍ ଏବଂ ବ୍ଲାଷ୍ଟ ଫର୍ନେସ୍ ଶେଲ୍ — ସଠିକ୍ ଷ୍ଟ୍ରକ୍ଚରାଲ୍ କାମ, ସମ୍ପୂର୍ଣ୍ଣ ସୁରକ୍ଷା ସହିତ।",
+    viewProjects: "କାମ ଦେଖନ୍ତୁ",
+    requestQuote: "ପ୍ରକଳ୍ପ ବିଷୟରେ ଆଲୋଚନା କରନ୍ତୁ",
     stats: [
       { label: 'ଷ୍ଟିଲ୍ ପ୍ଲାଣ୍ଟ ଅଭିଜ୍ଞତା (ବର୍ଷ)' },
       { label: 'TSK ଏବଂ JSP ଅଙ୍ଗୁଳରେ କର୍ମଚାରୀ' },
@@ -53,20 +51,84 @@ export const or: Translations = {
       { label: 'ବୃହତ୍ତମ ଏକକ ଷ୍ଟ୍ରକ୍ଚର ଇରେକ୍ସନ୍' },
     ],
     clientsLabel: 'ଭାରତର ପ୍ରମୁଖ ଷ୍ଟିଲ୍ ଉତ୍ପାଦକମାନଙ୍କ ଦ୍ୱାରା ବିଶ୍ୱାସଯୋଗ୍ୟ',
-    services: {
-      eyebrow: 'ଆମେ କଣ କରୁ',
-      title: 'ସମ୍ପୂର୍ଣ୍ଣ ଷ୍ଟିଲ୍ ପ୍ଲାଣ୍ଟ ନିର୍ବାହ',
-      desc: 'ଫ୍ୟାବ୍ରିକେସନ୍, ଇରେକ୍ସନ୍, ପାଇପିଂ, ଉପକରଣ ଏବଂ ମ୍ୟାନପାୱାର — ଏକୀକୃତ ଷ୍ଟିଲ୍ ପ୍ଲାଣ୍ଟର ପ୍ରତ୍ୟେକ ମୁଖ୍ୟ ଅଞ୍ଚଳରେ।',
-      allLink: 'ସମସ୍ତ ସେବା',
+    scene: {
+      label: "ଷ୍ଟିଲ୍ ପ୍ଲାଣ୍ଟ ବେ ଏବଂ ବ୍ଲାଷ୍ଟ ଫର୍ନେସ୍ ଇରେକ୍ସନ୍ର 3D ମଡେଲ୍",
+      hint: "ଘୁରାଇବାକୁ ଟାଣନ୍ତୁ · କୌଣସି ଅଂଶରେ ଟାପ୍ କରନ୍ତୁ",
+      tonnageLabel: "ଇରେକ୍ଟ ହୋଇଥିବା ଟନେଜ୍, TSK Phase-II",
+      rebuild: "ପୁଣି ଗଢ଼ନ୍ତୁ",
+      phases: ["ବେସ୍ ପ୍ଲେଟ୍", "କଲମ୍ ଠିଆ ହେଉଛି", "ଫର୍ନେସ୍ ଶେଲ୍, ରିଙ୍ଗ ପରେ ରିଙ୍ଗ", "କ୍ରେନ୍ ଗର୍ଡର", "ଟାଇ ବିମ୍", "ବ୍ରେସିଂ ଏବଂ ଟାୱାର", "ରୁଫ୍ ଟ୍ରସ୍", "ଇରେକ୍ସନ୍ ସମ୍ପୂର୍ଣ୍ଣ"],
+      cardTitle: "ସଂରଚନା",
+      cardCount: "7ଟି ଅଂଶ",
+      cardHint: "ଯେକୌଣସି ଅଂଶ ଉପରେ ହୋଭର୍ କିମ୍ବା ଟାପ୍ କରନ୍ତୁ",
+      cardBody: "ଏହି ମଡେଲର ପ୍ରତ୍ୟେକ ଅଂଶ ଟାଟା ଷ୍ଟିଲ୍ କଲିଙ୍ଗନଗରରେ SJCର ସେହି କାମ ସହିତ ଯୋଡ଼ା ଯାହାକୁ ଏହା ଦର୍ଶାଏ।",
+      fallbackCaption: "କଲମ୍ ଇରେକ୍ସନ୍",
+      parts: {
+        columns: {
+          t: "କଲମ୍",
+          h: "ARP Building, CRM — TSK Phase-II",
+          f: "CRMରେ ସମ୍ପୂର୍ଣ୍ଣ ସଂରଚନା ଇରେକ୍ସନ୍, 2020–21: ଆମର ବୃହତ୍ତମ ଏକକ-ସଂରଚନା ଇରେକ୍ସନ୍।",
+        },
+        girders: {
+          t: "କ୍ରେନ୍ ଗର୍ଡର",
+          h: "CETP, ଟାଟା ଷ୍ଟିଲ୍ କଲିଙ୍ଗନଗର",
+          f: "ବିଲ୍ଡିଂ ଇରେକ୍ସନ୍ ଏବଂ ଫ୍ୟାବ୍ରିକେସନ୍, crane guider ଏବଂ rail alignment। 80% ସମ୍ପୂର୍ଣ୍ଣ।",
+        },
+        trusses: {
+          t: "ରୁଫ୍ ଟ୍ରସ୍",
+          h: "CRM ଏବଂ Pellet Plant",
+          f: "Role Colland Plantର କଲମ୍ ଏବଂ ରୁଫ୍ ଟ୍ରସ୍ (300 MT); screen buildingର ଫ୍ଲୋର, ରୁଫ୍ ଟ୍ରସ୍ ଏବଂ ରୁଫ୍ ବିମ୍ (150 MT)।",
+        },
+        beams: {
+          t: "ବିମ୍ ଏବଂ ବ୍ରେସିଂ",
+          h: "Pellet Plant induration building",
+          f: "Crane guider, floor beam ଏବଂ ସିଡ଼ି, 2022–24।",
+        },
+        furnace: { t: "ଫର୍ନେସ୍ ଶେଲ୍", h: "BF-2, TSK Phase-II", f: "ମୁଖ୍ୟ ଫର୍ନେସ୍ ଶେଲ୍ ଇରେକ୍ସନ୍, ଭାଗ 3 ଓ 4, 2022–24।" },
+        towers: { t: "ଫର୍ନେସ୍ ଟାୱାର", h: "BF-2, TSK Phase-II", f: "ଫର୍ନେସର ମଧ୍ୟ ଏବଂ ଉପର ଟାୱାର, 2022–24।" },
+        plates: {
+          t: "ବେସ୍ ପ୍ଲେଟ୍",
+          h: "Scope ଏବଂ mobilisation",
+          f: "BOQ, ପ୍ଲାଣ୍ଟ ଅଞ୍ଚଳ ଏବଂ manpower mix ସମୀକ୍ଷା, ତାପରେ supervisors, safety stewards ଏବଂ ଦକ୍ଷ କାରିଗରଙ୍କୁ ସାଇଟରେ ନିୟୋଜନ।",
+        },
+      },
     },
-    plant: {
-      eyebrow: 'ପ୍ଲାଣ୍ଟ ବିଶେଷଜ୍ଞତା',
-      title: 'ଏକୀକୃତ ଷ୍ଟିଲ୍ ପ୍ଲାଣ୍ଟର ପ୍ରତ୍ୟେକ ଜୋନ୍',
+    floor: {
+      eyebrow: "ଆମେ କଣ କରୁ",
+      title: "ଗୋଟିଏ ପ୍ଲାଣ୍ଟ ଫ୍ଲୋରରେ ଆଠଟି ଟ୍ରେଡ୍",
+      desc: "ବ୍ଲାଷ୍ଟ ଫର୍ନେସ୍ ଠାରୁ ରୋଲିଂ ମିଲ୍ ପର୍ଯ୍ୟନ୍ତ — ଆମର ନିଜ supervisors, fitters, welders ଏବଂ riggers ଦ୍ୱାରା। ଫ୍ଲୋରକୁ ପାର୍ଶ୍ୱକୁ ଟାଣନ୍ତୁ।",
+      prev: "ପୂର୍ବ ସେବା",
+      next: "ପରବର୍ତ୍ତୀ ସେବା",
+      allLink: "ସମସ୍ତ ସେବା",
     },
-    projects: {
-      eyebrow: 'ଚାଲୁଥିବା କାମ',
-      title: 'ଟାଟା ଷ୍ଟିଲ୍ କଲିଙ୍ଗନଗର ଏବଂ ଜିନ୍ଦଲ ଷ୍ଟିଲ୍ ଅଙ୍ଗୁଳ',
-      fullHistory: 'ସମ୍ପୂର୍ଣ୍ଣ ପ୍ରକଳ୍ପ ଇତିହାସ',
+    phase2: {
+      eyebrow: "TSK Phase-II",
+      title: "TSK Phase-II, ସ୍ତର ପରେ ସ୍ତର",
+      desc: "ଟାଟା ଷ୍ଟିଲ୍ କଲିଙ୍ଗନଗରରେ ସାତଟି କାମ, 2020 ରୁ 2024, ମୋଟ {total} MT। ପ୍ରତ୍ୟେକ ସ୍ଲାବ୍ ଗୋଟିଏ କାମ, ତାର ଟନେଜ୍ ଅନୁସାରେ ଆକାର — ଏକ କାମ ବାଛନ୍ତୁ ଓ ତାକୁ ଷ୍ଟାକ୍ରୁ ଉଠାନ୍ତୁ।",
+    },
+    running: {
+      eyebrow: "ଚାଲୁଥିବା କାମ",
+      title: "ବର୍ତ୍ତମାନ ଚାଲୁଛି",
+      built: "ଯେଉଁ ପ୍ଲାଣ୍ଟରେ ଆମେ କାମ କରିଛୁ",
+      complete: "ସମ୍ପୂର୍ଣ୍ଣ",
+      fullHistory: "ସମ୍ପୂର୍ଣ୍ଣ ପ୍ରକଳ୍ପ ଇତିହାସ",
+    },
+    people: {
+      eyebrow: "ଆମ ଲୋକ",
+      title: "ସମାନ ସାଇଟରେ ଦୁଇ ପିଢ଼ି",
+      desc: "1992ରେ Balaji Construction ଜାମସେଦପୁରର ଷ୍ଟିଲ୍-ପ୍ଲାଣ୍ଟ ପରିବେଶରେ ଆରମ୍ଭ ହେଲା। 2016ରେ ଏହା ଶ୍ରୀ ଜଗନ୍ନାଥ କନ୍ସ୍ଟ୍ରକ୍ସନ ହେଲା — ଓଡ଼ିଶାରେ ଗଢ଼ି ଉଠୁଥିବା ନୂଆ ପ୍ଲାଣ୍ଟ ପାଇଁ।",
+      more: "ଆମ କାହାଣୀ",
+    },
+    awards: {
+      eyebrow: "ସ୍ୱୀକୃତି",
+      title: "ସାଇଟରେ ଏବଂ ସାଇଟ ବାହାରେ ସମ୍ମାନିତ",
+      desc: "ISO 45001:2018 ପ୍ରମାଣିତ, ଟାଟା ଷ୍ଟିଲ୍ରୁ 4-ତାରକା ସୁରକ୍ଷା ମତ, ଏବଂ 2024 ରୁ 2026 ମଧ୍ୟରେ {count}ଟି ସମ୍ମାନ।",
+      link: "ସମସ୍ତ ପୁରସ୍କାର ଦେଖନ୍ତୁ",
+    },
+    cta: {
+      title: "ବିସ୍ତାର କିମ୍ବା shutdown ର ଯୋଜନା କରୁଛନ୍ତି?",
+      desc: "ଆମକୁ ପ୍ଲାଣ୍ଟ ଅଞ୍ଚଳ, scope ଏବଂ ସମୟସୀମା ଜଣାନ୍ତୁ। ଆମେ supervisors, safety stewards ଏବଂ ଦକ୍ଷ କାରିଗରଙ୍କୁ ସାଇଟରେ ନିୟୋଜିତ କରୁ।",
+      call: "କଲ୍ କରନ୍ତୁ",
+      office: "ପଞ୍ଜୀକୃତ କାର୍ଯ୍ୟାଳୟ",
     },
     gallery: {
       eyebrow: 'ସାଇଟରେ',
@@ -74,33 +136,6 @@ export const or: Translations = {
       desc: 'ଟାଟା ଷ୍ଟିଲ୍ କଲିଙ୍ଗନଗର ଏବଂ ଆମ ପୋର୍ଟଫୋଲିଓର ଫଟୋ — ଷ୍ଟ୍ରକ୍ଚରାଲ୍ ଇରେକ୍ସନ୍, ପାଇପିଂ, କ୍ରେନ୍ ଲିଫ୍ଟ ଏବଂ ସୁରକ୍ଷା କାର୍ଯ୍ୟକ୍ରମ।',
       cta: 'ସମ୍ପୂର୍ଣ୍ଣ ପ୍ରକଳ୍ପ ପୋର୍ଟଫୋଲିଓ ଦେଖନ୍ତୁ',
     },
-    trust: {
-      safetyTitle: '4-ତାରକା ସୁରକ୍ଷା ମତ',
-      safetyDesc: 'ଟାଟା ଷ୍ଟିଲ୍ ଦ୍ୱାରା ସୁରକ୍ଷା ଅନୁପାଳନ ପାଇଁ ସ୍ୱୀକୃତ — ପ୍ରତ୍ୟେକ ସାଇଟରେ ଅନିବାର୍ଯ୍ୟ ମାନଦଣ୍ଡ।',
-      msmeTitle: 'ପୁରସ୍କୃତ MSME',
-      msmeDesc: 'India 5000 Best MSME Awards 2024 ଏବଂ 2026 — ଗୁଣବତ୍ତା, ଉତ୍କୃଷ୍ଟତା ଏବଂ ଗ୍ରାହକ ସନ୍ତୁଷ୍ଟି ପାଇଁ ସମ୍ମାନିତ।',
-      workforceTitle: '800+ ଦକ୍ଷ କର୍ମବଳ',
-      workforceDesc: 'TSK ଏବଂ JSP ଅଙ୍ଗୁଳରେ 350+, L&T ଅଧୀନରେ 450+ — ଔସତ 15+ ବର୍ଷ ଅଭିଜ୍ଞତା।',
-    },
-    awards: {
-      eyebrow: 'ସ୍ୱୀକୃତି',
-      title: 'ପୁରସ୍କାର ଏବଂ ପ୍ରମାଣପତ୍ର',
-      link: 'ସମସ୍ତ ପୁରସ୍କାର ଦେଖନ୍ତୁ',
-    },
-    cta: {
-      title: 'ଆପଣଙ୍କ ପରବର୍ତ୍ତୀ ପ୍ରକଳ୍ପ ବିଷୟରେ ଆଲୋଚନା କରିବେ?',
-      desc: '600 ଟନ୍ ଷ୍ଟ୍ରକ୍ଚର ଇରେକ୍ସନ୍ ପର୍ଯ୍ୟନ୍ତ — ଆପଣଙ୍କ scope ଜଣାନ୍ତୁ, ଆମେ ଶୀଘ୍ର ଉତ୍ତର ଦେବୁ।',
-    },
-  },
-  whyUs: {
-    eyebrow: 'କାହିଁଁ SJC',
-    title: 'ଏକୀକୃତ ଷ୍ଟିଲ୍ ପ୍ଲାଣ୍ଟ ପାଇଁ ନିର୍ମିତ',
-    items: [
-      { stat: '34+ ବର୍ଷ', title: 'ଷ୍ଟିଲ୍-ପ୍ଲାଣ୍ଟ ମୂଳ', desc: 'ଟାଟା ଷ୍ଟିଲ୍ ଜ�amshedpur ଭିତରେ ଜନ୍ମ — ସାଧାରଣ ଠିକାଦାର ନୁହେଁ।' },
-      { stat: '4-ତାରକା', title: 'ସୁରକ୍ଷା-ପ୍ରଥମ ସଂସ୍କୃତି', desc: 'ଟାଟା ଷ୍ଟିଲ୍ ସୁରକ୍ଷା ମତ, ଦୈନିକ toolbox talks ଏବଂ ଅଗ୍ନି ସେବା କାର୍ଯ୍ୟକ୍ରମ।' },
-      { stat: '800+', title: 'ଚାହିଦା ଅନୁସାରେ ପରିମାଣ', desc: 'ବିସ୍ତାର କିମ୍ବା shutdown ପାଇଁ ଦିନ ମଧ୍ୟରେ ଶତାଧିକ riggers, welders mobilise।' },
-      { stat: '600 MT', title: 'ଭାରୀ ଲିଫ୍ଟ ପ୍ରସ୍ତୁତ', desc: 'TSK Phase-IIରେ ଏକକ ଷ୍ଟ୍ରକ୍ଚର ଇରେକ୍ସନ୍ରେ ପ୍ରମାଣିତ ସାମର୍ଥ୍ୟ।' },
-    ],
   },
   process: {
     eyebrow: 'ଆମେ କିପରି କାମ କରୁ',
@@ -110,15 +145,6 @@ export const or: Translations = {
       { step: '02', title: 'Fabrication ଏବଂ pre-assembly', desc: 'ଷ୍ଟ୍ରକ୍ଚରାଲ୍ fabrication, piping spools — client drawings ଅନୁସାରେ।' },
       { step: '03', title: 'Erection ଏବଂ alignment', desc: 'Crane-assisted lifts, columns, trusses, furnace shellsର ସଠିକ୍ alignment।' },
       { step: '04', title: 'Handover ଏବଂ maintenance', desc: 'Quality checks, safety clearance ଏବଂ maintenance contractsକୁ seamless transition।' },
-    ],
-  },
-  recognition: {
-    eyebrow: 'Client ସ୍ୱୀକୃତି',
-    title: 'ଆମ partners କଣ କୁହନ୍ତି',
-    quotes: [
-      { quote: 'TSK Phase-II Expansion Projectରେ ଉତ୍କୃଷ୍ଟ ଅବଦାନ ପାଇଁ ପ୍ରଶଂସା ପତ୍ର।', source: 'Tata Steel', year: '2025' },
-      { quote: 'Best Safety Compliance Business Partner — Service Category।', source: 'Tata Steel', year: '2024' },
-      { quote: 'ଭାରୀ ଷ୍ଟ୍ରକ୍ଚରାଲ୍ fabrication ଏବଂ erection ପାଇଁ Excellence Award।', source: 'National Achievers Recognition Forum', year: '2026' },
     ],
   },
   resourceHub: {
@@ -186,6 +212,7 @@ export const or: Translations = {
       { title: 'General Order Supply', desc: 'Project schedules ଏବଂ client specifications ଅନୁସାରେ procurement support।' },
       { title: 'Safety & Quality', desc: 'ISO 45001:2018 ପ୍ରମାଣିତ occupational health ଓ safety management, ସହିତ Tata Steelରୁ 4-Star Safety rating।' },
     ],
+    areas: ["BF · CRM · Pellet Plant", "BF · SMS · HSM", "BF · SMS · HSM · Sinter", "SMS · RMHS", "ସମସ୍ତ ପ୍ଲାଣ୍ଟ ଅଞ୍ଚଳ", "ଚାଲୁଥିବା ପ୍ଲାଣ୍ଟ", "ସମଗ୍ର ପ୍ରକଳ୍ପ", "ପ୍ରତ୍ୟେକ ସାଇଟ"],
     plantAreas: ['Blast Furnace (BF)', 'COBP', 'Sinter Plant', 'RMHS', 'SMS', 'CEPT', 'Pellet Plant', 'HSM / CRM'],
   },
   projects: {

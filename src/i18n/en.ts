@@ -38,12 +38,10 @@ export const en = {
   },
   home: {
     activeBadge: 'Active at Tata Steel Kalinganagar & Jindal Steel Angul (Running)',
-    heroWords: ['We', 'build', 'steel', 'plants', 'that', 'last', 'generations'],
-    heroHighlightWords: ['steel', 'plants'],
-    heroSub:
-      'M/s Shree Jagannath Construction — engineers and contractors. From blast furnace erection to pellet plant fabrication, we deliver precise structural work across India\'s leading integrated steel plants.',
-    viewProjects: 'View our projects',
-    requestQuote: 'Request a quote',
+    heroTitle: "We erect the steel that steel plants stand on.",
+    heroSub: "Columns, crane girders, roof trusses and blast furnace shells for India's leading integrated steel plants. Precise structural work, delivered safely.",
+    viewProjects: "See the jobs",
+    requestQuote: "Discuss a project",
     stats: [
       { label: 'Years of steel-plant experience' },
       { label: 'Workers at TSK & JSP Angul' },
@@ -51,20 +49,84 @@ export const en = {
       { label: 'Largest single-structure erection' },
     ],
     clientsLabel: "Trusted by India's leading steel producers",
-    services: {
-      eyebrow: 'What we do',
-      title: 'End-to-end steel plant execution',
-      desc: 'Fabrication, erection, piping, equipment and manpower — deployed across every major area of an integrated steel plant.',
-      allLink: 'All services',
+    scene: {
+      label: "3D model of a steel plant bay and blast furnace being erected",
+      hint: "Drag to rotate · tap a member",
+      tonnageLabel: "Tonnage erected, TSK Phase-II",
+      rebuild: "Rebuild",
+      phases: ["Base plates", "Columns rising", "Furnace shell, ring by ring", "Crane girders", "Tie beams", "Bracing and towers", "Roof trusses", "Erection complete"],
+      cardTitle: "The structure",
+      cardCount: "7 parts",
+      cardHint: "Hover or tap any member",
+      cardBody: "Every part of this model is tagged with the SJC job it stands for at Tata Steel Kalinganagar.",
+      fallbackCaption: "Column erection",
+      parts: {
+        columns: {
+          t: "Columns",
+          h: "ARP Building, CRM — TSK Phase-II",
+          f: "Total structure erection at the CRM, 2020–21: our largest single-structure erection.",
+        },
+        girders: {
+          t: "Crane girders",
+          h: "CETP, Tata Steel Kalinganagar",
+          f: "Building erection and fabrication, crane guider and rail alignment. 80% complete.",
+        },
+        trusses: {
+          t: "Roof trusses",
+          h: "CRM & Pellet Plant",
+          f: "Role Colland Plant columns and roof truss (300 MT); screen building floor, roof truss and roof beam (150 MT).",
+        },
+        beams: {
+          t: "Beams & bracing",
+          h: "Pellet Plant induration building",
+          f: "Crane guider, floor beams and staircase, 2022–24.",
+        },
+        furnace: { t: "Furnace shell", h: "BF-2, TSK Phase-II", f: "Main furnace shell erection, parts 3 & 4, 2022–24." },
+        towers: { t: "Furnace towers", h: "BF-2, TSK Phase-II", f: "Furnace middle and upper towers, 2022–24." },
+        plates: {
+          t: "Base plates",
+          h: "Scope & mobilisation",
+          f: "Review the BOQ, plant area and manpower mix, then deploy supervisors, safety stewards and skilled trades to site.",
+        },
+      },
     },
-    plant: {
-      eyebrow: 'Plant expertise',
-      title: 'Every zone of the integrated steel plant',
+    floor: {
+      eyebrow: "What we do",
+      title: "Eight trades on one plant floor",
+      desc: "From the blast furnace to the rolling mill, carried out by our own supervisors, fitters, welders and riggers. Drag the floor sideways.",
+      prev: "Previous services",
+      next: "Next services",
+      allLink: "All services",
     },
-    projects: {
-      eyebrow: 'Current work',
-      title: 'Tata Steel Kalinganagar & Jindal Steel Angul',
-      fullHistory: 'Full project history',
+    phase2: {
+      eyebrow: "TSK Phase-II",
+      title: "TSK Phase-II, taken apart",
+      desc: "Seven jobs at Tata Steel Kalinganagar, 2020 to 2024, totalling {total} MT. Each slab is one job, sized by its tonnage — pick a job to lift it out of the stack.",
+    },
+    running: {
+      eyebrow: "Current work",
+      title: "Running now",
+      built: "Plants we have built in",
+      complete: "Complete",
+      fullHistory: "Full project history",
+    },
+    people: {
+      eyebrow: "Our people",
+      title: "Two generations on the same sites",
+      desc: "Balaji Construction began in 1992 inside the Jamshedpur steel-plant ecosystem. In 2016 it became Shree Jagannath Construction, built for the new plants rising in Odisha.",
+      more: "Our story",
+    },
+    awards: {
+      eyebrow: "Recognition",
+      title: "Recognised on site and off it",
+      desc: "ISO 45001:2018 certified, a 4-Star Safety rating from Tata Steel, and {count} recognitions between 2024 and 2026.",
+      link: "View all awards",
+    },
+    cta: {
+      title: "Planning an expansion or a shutdown?",
+      desc: "Tell us the plant area, scope and timeline. We mobilise supervisors, safety stewards and skilled trades to site.",
+      call: "Call",
+      office: "Registered office",
     },
     gallery: {
       eyebrow: 'On site',
@@ -72,36 +134,6 @@ export const en = {
       desc: 'Photos from active projects at Tata Steel Kalinganagar and across our portfolio — structural erection, piping, crane lifts and safety programmes.',
       cta: 'See full project portfolio',
     },
-    trust: {
-      safetyTitle: '4-Star Safety Rating',
-      safetyDesc:
-        'Recognised by Tata Steel for safety compliance — a non-negotiable standard across every site we operate.',
-      msmeTitle: 'Award-winning MSME',
-      msmeDesc:
-        'India 5000 Best MSME Awards winner in 2024 and 2026 — recognised for quality, excellence and customer satisfaction.',
-      workforceTitle: '800+ skilled workforce',
-      workforceDesc:
-        '350+ at TSK & JSP Angul, 450+ under L&T — technicians with 15+ years average experience in steel plant erection.',
-    },
-    awards: {
-      eyebrow: 'Recognition',
-      title: 'Awards & certifications',
-      link: 'View all awards',
-    },
-    cta: {
-      title: 'Ready to discuss your next project?',
-      desc: 'From manpower supply to 600-tonne structural erection — tell us about your scope and we\'ll respond promptly.',
-    },
-  },
-  whyUs: {
-    eyebrow: 'Why SJC',
-    title: 'Built for integrated steel plants',
-    items: [
-      { stat: '34+ yrs', title: 'Steel-plant native', desc: 'Born inside Tata Steel Jamshedpur — not a general contractor adapting to plants.' },
-      { stat: '4-Star', title: 'Safety-first culture', desc: 'Tata Steel safety rating with daily toolbox talks and fire-service programmes on site.' },
-      { stat: '800+', title: 'Scale on demand', desc: 'Mobilise hundreds of riggers, welders and fitters within days for expansion or shutdown.' },
-      { stat: '600 MT', title: 'Heavy lift ready', desc: 'Proven capability on single-structure erection jobs at TSK Phase-II.' },
-    ],
   },
   process: {
     eyebrow: 'How we work',
@@ -111,15 +143,6 @@ export const en = {
       { step: '02', title: 'Fabrication & pre-assembly', desc: 'Structural fabrication, piping spools and equipment prep — aligned to client drawings and weld procedures.' },
       { step: '03', title: 'Erection & alignment', desc: 'Crane-assisted lifts, precision alignment of columns, trusses, furnace shells and process equipment.' },
       { step: '04', title: 'Handover & maintenance', desc: 'Quality checks, safety clearance and seamless transition to regular or shutdown maintenance contracts.' },
-    ],
-  },
-  recognition: {
-    eyebrow: 'Client recognition',
-    title: 'What our partners say',
-    quotes: [
-      { quote: 'Certificate of Appreciation for outstanding contribution to TSK Phase-II Expansion Project.', source: 'Tata Steel', year: '2025' },
-      { quote: 'Best Safety Compliance Business Partner — Service Category.', source: 'Tata Steel', year: '2024' },
-      { quote: 'Excellence Award for Heavy Structural Fabrication & Erection.', source: 'National Achievers Recognition Forum', year: '2026' },
     ],
   },
   resourceHub: {
@@ -189,6 +212,7 @@ export const en = {
       { title: 'General Order Supply', desc: 'Procurement and supply support aligned to project schedules and client specifications.' },
       { title: 'Safety & Quality', desc: 'ISO 45001:2018 certified occupational health and safety management, with a 4-Star Safety rating from Tata Steel.' },
     ],
+    areas: ["BF · CRM · Pellet Plant", "BF · SMS · HSM", "BF · SMS · HSM · Sinter", "SMS · RMHS", "All plant areas", "Running plants", "Project-wide", "Every site"],
     plantAreas: ['Blast Furnace (BF)', 'COBP', 'Sinter Plant', 'RMHS', 'SMS', 'CEPT', 'Pellet Plant', 'HSM / CRM'],
   },
   projects: {
