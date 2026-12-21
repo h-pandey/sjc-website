@@ -40,8 +40,8 @@ export const hi: Translations = {
   },
   home: {
     activeBadge: 'टाटा स्टील कलिंगनगर और जिंदल स्टील अंगुल में सक्रिय (चल रहा है)',
-    heroTitle: "हम वह स्टील खड़ा करते हैं जिस पर स्टील प्लांट टिके होते हैं।",
-    heroSub: "भारत के प्रमुख एकीकृत इस्पात संयंत्रों के लिए कॉलम, क्रेन गर्डर, रूफ ट्रस और ब्लास्ट फर्नेस शेल — सटीक संरचनात्मक कार्य, पूरी सुरक्षा के साथ।",
+    heroTitle: "भारत के इस्पात संयंत्रों के लिए स्ट्रक्चरल स्टील इरेक्शन।",
+    heroSub: "कॉलम, क्रेन गर्डर, रूफ ट्रस और ब्लास्ट फर्नेस शेल — टाटा स्टील, जिंदल स्टील और L&T के लिए। सटीक संरचनात्मक कार्य, पूरी सुरक्षा के साथ।",
     viewProjects: "कार्य देखें",
     requestQuote: "परियोजना पर चर्चा करें",
     stats: [
@@ -94,16 +94,16 @@ export const hi: Translations = {
     },
     floor: {
       eyebrow: "हम क्या करते हैं",
-      title: "एक प्लांट फ्लोर पर आठ ट्रेड",
-      desc: "ब्लास्ट फर्नेस से रोलिंग मिल तक — हमारे अपने supervisors, fitters, welders और riggers द्वारा। फ्लोर को बगल में खींचें।",
+      title: "साइट पर हम क्या करते हैं",
+      desc: "ब्लास्ट फर्नेस से रोलिंग मिल तक — हमारे अपने supervisors, fitters, welders और riggers द्वारा। सभी आठ देखने के लिए पंक्ति को खींचें।",
       prev: "पिछली सेवाएं",
       next: "अगली सेवाएं",
       allLink: "सभी सेवाएं",
     },
     phase2: {
       eyebrow: "TSK Phase-II",
-      title: "TSK Phase-II, परत दर परत",
-      desc: "टाटा स्टील कलिंगनगर में सात कार्य, 2020 से 2024, कुल {total} MT। हर स्लैब एक कार्य है, उसके टनेज के आकार का — कोई कार्य चुनें और उसे ढेर से ऊपर उठाएं।",
+      title: "टाटा स्टील कलिंगनगर Phase-II में सात कार्य",
+      desc: "2020 से 2024, कुल {total} MT। हर स्लैब एक कार्य है, उसके टनेज के आकार का। कोई कार्य चुनें और देखें उसमें क्या शामिल था।",
     },
     running: {
       eyebrow: "वर्तमान कार्य",
@@ -120,7 +120,7 @@ export const hi: Translations = {
     },
     awards: {
       eyebrow: "मान्यता",
-      title: "साइट पर और साइट के बाहर सम्मानित",
+      title: "सुरक्षा और उद्योग पुरस्कार",
       desc: "ISO 45001:2018 प्रमाणित, टाटा स्टील से 4-स्टार सुरक्षा रेटिंग, और 2024 से 2026 के बीच {count} सम्मान।",
       link: "सभी पुरस्कार देखें",
     },
@@ -132,14 +132,14 @@ export const hi: Translations = {
     },
     gallery: {
       eyebrow: 'साइट पर',
-      title: 'असली काम। असली इस्पात संयंत्र।',
+      title: 'हमारी साइटों की तस्वीरें',
       desc: 'टाटा स्टील कलिंगनगर और हमारे पोर्टफोलियो की तस्वीरें — संरचनात्मक इरेक्शन, पाइपिंग, क्रेन लिफ्ट और सुरक्षा कार्यक्रम।',
       cta: 'पूर्ण परियोजना पोर्टफोलियो देखें',
     },
   },
   process: {
     eyebrow: 'हम कैसे काम करते हैं',
-    title: 'Mobilisation से handover तक',
+    title: 'हम एक job कैसे चलाते हैं',
     steps: [
       { step: '01', title: 'Scope और mobilisation', desc: 'BOQ, संयंत्र क्षेत्र और manpower mix की समीक्षा। supervisors, safety stewards deploy करें।' },
       { step: '02', title: 'Fabrication और pre-assembly', desc: 'संरचनात्मक fabrication, piping spools — client drawings के अनुसार।' },
@@ -163,8 +163,8 @@ export const hi: Translations = {
   about: {
     hero: {
       eyebrow: 'हमारी कहानी',
-      title: 'तीन दशकों का इस्पात संयंत्र निपुणता',
-      desc: '1992 में Balaji Construction से आज Shree Jagannath Construction — अनुभव और modern execution का संयोजन।',
+      title: 'स्टील प्लांट निर्माण में तीस से अधिक वर्ष',
+      desc: 'Balaji Construction 1992 में जमशेदपुर में शुरू हुई। 2016 में अगली पीढ़ी ने Shree Jagannath Construction बनाई और काम को ओडिशा तक ले गई।',
     },
     historyTitle: 'Company इतिहास',
     history: [
@@ -198,8 +198,8 @@ export const hi: Translations = {
   services: {
     hero: {
       eyebrow: 'सेवाएं',
-      title: 'Full-spectrum steel plant contracting',
-      desc: 'Fabrication, erection, piping, equipment, manpower और maintenance — safety-first execution।',
+      title: 'Steel plants के अंदर हम क्या करते हैं',
+      desc: 'Fabrication, erection, piping, equipment, manpower और maintenance — blast furnaces, steel melt shops, rolling mills और sinter plants में।',
     },
     coverage: { eyebrow: 'Coverage', title: 'Plant areas जहां हम काम करते हैं' },
     items: [
@@ -218,8 +218,8 @@ export const hi: Translations = {
   projects: {
     hero: {
       eyebrow: 'Portfolio',
-      title: 'भारत के steel heartland में projects',
-      desc: 'Tata Steel Jamshedpur से Kalinganagar Phase-II — तीन दशकों का fabrication और erection।',
+      title: 'हमने कहां काम किया है',
+      desc: 'Tata Steel Jamshedpur से Kalinganagar Phase-II तक — 1992 से पूरे भारत के integrated steel plants में fabrication और erection।',
     },
     ongoing: { eyebrow: 'Ongoing', title: 'Tata Steel Kalinganagar और Jindal Steel Angul में active' },
     phase2: {
@@ -266,8 +266,8 @@ export const hi: Translations = {
   gallery: {
     hero: {
       eyebrow: 'Gallery',
-      title: 'Steel, मेहनत और precision',
-      desc: 'हमारी active sites की हर तस्वीर — structural erection, crane lifts, safety programmes, team recognition और award certificates।',
+      title: 'साइट की तस्वीरें',
+      desc: 'हमारी sites की तस्वीरें — structural erection, crane lifts, safety programmes, team recognition और award certificates।',
     },
     filters: { all: 'सभी', project: 'Projects', safety: 'Safety', team: 'Team', award: 'Awards' },
     stats: { photos: 'तस्वीरें', projects: 'Project sites', safety: 'Safety events', team: 'Team moments' },
@@ -276,12 +276,12 @@ export const hi: Translations = {
   capabilities: {
     hero: {
       eyebrow: 'Capabilities',
-      title: 'Scale पर skilled workforce',
+      title: 'हमारी workforce',
       desc: '800+ workers TSK, JSP Angul और L&T sites पर — औसत 15+ years steel plant erection experience।',
     },
     technicians: {
       eyebrow: 'Technician categories',
-      title: 'हर skill जो job मांगती है',
+      title: 'Site पर हमारे trades',
       desc: 'Job requirements के अनुसार manpower manage और rotate करते हैं। सभी workers strict safety rules follow करते हैं।',
     },
     breakdown: {
@@ -290,7 +290,7 @@ export const hi: Translations = {
       desc: 'Active workmen register से — CRM, Pellet Plant & BF-2, Kalinganagar।',
     },
     closing: {
-      title: 'Skills और experience का perfect mix',
+      title: 'अनुभवी supervisors, skilled trades',
       desc: 'Veteran supervisors और skilled tradespeople — fitters, welders, riggers, fabricators, safety stewards — on-time, safe delivery के लिए dedicated।',
     },
     techniciansList: [
@@ -312,7 +312,7 @@ export const hi: Translations = {
     hero: {
       eyebrow: 'Recognition',
       title: 'Awards & certifications',
-      desc: '2016 से केवल एक decade में Tata Steel, India 5000 और national forums से prestigious recognition।',
+      desc: '2016 से Tata Steel, India 5000 और national industry forums ने Shree Jagannath Construction को सम्मानित किया है।',
     },
     highlights: {
       safety: 'Safety Rating — Tata Steel',
@@ -337,7 +337,7 @@ export const hi: Translations = {
   contact: {
     hero: {
       eyebrow: 'Contact',
-      title: 'अपनी project पर चर्चा करें',
+      title: 'अपने project के बारे में बताएं',
       desc: 'Scope share करें — fabrication, erection, manpower या maintenance — हम promptly जवाब देंगे।',
     },
     banner: {
