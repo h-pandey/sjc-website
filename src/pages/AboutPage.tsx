@@ -62,7 +62,7 @@ export function AboutPage() {
       <section className="border-y border-edge bg-sand-2 py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <Reveal>
-            <SectionHeading subtitle={a.hero.eyebrow} title={a.milestones} align="center" />
+            <SectionHeading title={a.milestones} align="center" />
           </Reveal>
           <div className="relative mt-16">
             <div className="absolute left-4 top-0 hidden h-full w-px bg-gradient-to-b from-amber-500/50 via-edge to-transparent lg:left-1/2 lg:block" />
@@ -98,7 +98,7 @@ export function AboutPage() {
       <section className="py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <Reveal>
-            <SectionHeading subtitle={t.home.people.eyebrow} title={a.leadership} align="center" />
+            <SectionHeading title={a.leadership} align="center" />
           </Reveal>
           <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:mx-auto lg:max-w-6xl lg:grid-cols-3">
             {a.leaders.map((person, i) => (

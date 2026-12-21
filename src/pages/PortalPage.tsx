@@ -99,14 +99,11 @@ export function PortalPage() {
               </span>
               <h2 className="font-display mt-4 text-2xl font-bold text-ink">{p.profile.title}</h2>
               <div className="mt-8 grid gap-2 sm:grid-cols-2">
-                {p.profile.fields.map((field, i) => (
+                {p.profile.fields.map((field) => (
                   <div
                     key={field}
                     className="flex items-center gap-2 rounded-lg border border-edge bg-white px-4 py-3 text-sm text-ink"
                   >
-                    <span className="font-display text-xs font-bold text-amber-700/70">
-                      {String(i + 1).padStart(2, '0')}
-                    </span>
                     {field}
                   </div>
                 ))}

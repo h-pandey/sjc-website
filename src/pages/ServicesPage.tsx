@@ -31,9 +31,6 @@ export function ServicesPage() {
                       loading="lazy"
                       className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
                     />
-                    <span className="font-display absolute left-3 top-3 rounded-md bg-white/90 px-2 py-0.5 text-xs font-extrabold text-ink">
-                      {String(i + 1).padStart(2, '0')}
-                    </span>
                   </div>
                   <div className="flex flex-1 flex-col gap-2.5 p-6">
                     <ServiceIcon index={i} className="h-11 w-11" />
@@ -48,24 +45,17 @@ export function ServicesPage() {
         </div>
       </section>
 
-      <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <div className="hazard-rail opacity-85" />
-      </div>
-
       <ProcessSection />
 
       <section className="border-t border-edge bg-sand-2 py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <Reveal>
-            <SectionHeading subtitle={s.coverage.eyebrow} title={s.coverage.title} />
+            <SectionHeading title={s.coverage.title} />
           </Reveal>
           <div className="mt-12 grid grid-cols-2 gap-4 lg:grid-cols-4">
             {s.plantAreas.map((area, i) => (
               <Reveal key={area} delay={(i % 4) * 0.05}>
                 <div className="group relative overflow-hidden rounded-2xl border border-edge bg-white px-5 py-7 transition hover:-translate-y-0.5 hover:border-amber-500">
-                  <span className="font-display absolute right-4 top-3 text-xs font-extrabold text-amber-700/60">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
                   <span className="font-display text-lg font-bold text-ink">{area}</span>
                   <span className="absolute inset-x-0 bottom-0 h-1 origin-left scale-x-0 bg-amber-500 transition group-hover:scale-x-100" />
                 </div>

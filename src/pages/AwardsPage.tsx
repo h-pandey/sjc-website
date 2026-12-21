@@ -49,7 +49,7 @@ export function AwardsPage() {
           </div>
 
           <Reveal>
-            <SectionHeading subtitle={a.certificates.eyebrow} title={a.certificates.title} />
+            <SectionHeading title={a.certificates.title} />
           </Reveal>
           <div className="mb-16 mt-12">
             <GalleryGrid

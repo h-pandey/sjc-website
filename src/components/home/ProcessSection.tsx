@@ -9,10 +9,10 @@ export function ProcessSection() {
     <section className="py-24 lg:py-28">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <Reveal>
-          <SectionHeading subtitle={t.process.eyebrow} title={t.process.title} />
+          <SectionHeading title={t.process.title} />
         </Reveal>
         <div className="relative mt-14">
-          <div className="hazard-rail absolute left-0 right-0 top-7 hidden opacity-80 lg:block" />
+          <div className="absolute left-0 right-0 top-7 hidden h-px bg-ink/15 lg:block" />
           <ol className="relative m-0 grid list-none gap-6 p-0 sm:grid-cols-2 lg:grid-cols-4">
             {t.process.steps.map((step, i) => (
               <Reveal key={step.step} delay={i * 0.08}>

@@ -3,7 +3,6 @@ import { stats } from '../data/company'
 import { galleryItems } from '../data/gallery'
 import { useI18n } from '../i18n/context'
 import { Button, Reveal, SectionHeading } from '../components/ui'
-import { useCountUp } from '../components/useCountUp'
 import { GalleryGrid } from '../components/Gallery'
 import { ClientMarquee } from '../components/ClientMarquee'
 import { Hero3D } from '../components/home/Hero3D'
@@ -15,11 +14,10 @@ import { AwardsBand } from '../components/home/AwardsBand'
 import { ContactBand } from '../components/home/ContactBand'
 
 function BigStat({ value, suffix, label }: { value: number; suffix: string; label: string }) {
-  const { ref, count } = useCountUp(value)
   return (
-    <div ref={ref} className="border-b border-edge py-6 pr-4 sm:border-b-0 sm:border-r sm:last:border-r-0">
+    <div className="border-b border-edge py-6 pr-4 sm:border-b-0 sm:border-r sm:last:border-r-0">
       <div className="font-display whitespace-nowrap text-[clamp(2.6rem,5.4vw,4.75rem)] font-extrabold leading-none text-ink tabular-nums">
-        {count.toLocaleString('en-IN')}
+        {value.toLocaleString('en-IN')}
         <em className="text-[0.5em] not-italic text-amber-700">{suffix}</em>
       </div>
       <span className="mt-3 block text-[15px] text-ink-2">{label}</span>
@@ -54,7 +52,6 @@ export function HomePage() {
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <Reveal>
             <SectionHeading
-              subtitle={h.gallery.eyebrow}
               title={h.gallery.title}
               description={h.gallery.desc}
               action={

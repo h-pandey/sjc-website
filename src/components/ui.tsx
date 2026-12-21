@@ -1,5 +1,4 @@
 import { motion, useInView } from 'framer-motion'
-import { useCountUp } from './useCountUp'
 import clsx from 'clsx'
 import { useRef, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
@@ -52,16 +51,14 @@ export function SectionLabel({ children, className }: { children: ReactNode; cla
   )
 }
 
-/** Editorial section head: eyebrow + big headline, with the intro (and an optional action) beside it on wide screens. */
+/** Editorial section head: big headline, with the intro (and an optional action) beside it on wide screens. */
 export function SectionHeading({
   title,
-  subtitle,
   description,
   action,
   align = 'left',
 }: {
   title: string
-  subtitle?: string
   description?: ReactNode
   action?: ReactNode
   align?: 'left' | 'center'
@@ -69,8 +66,7 @@ export function SectionHeading({
   if (align === 'center') {
     return (
       <div className="mx-auto max-w-3xl text-center">
-        {subtitle && <SectionLabel>{subtitle}</SectionLabel>}
-        <h2 className="font-display mt-4 text-[clamp(1.9rem,3.3vw,2.9rem)] font-extrabold leading-[1.05] text-ink">
+        <h2 className="font-display text-[clamp(1.9rem,3.3vw,2.9rem)] font-extrabold leading-[1.05] text-ink">
           {title}
         </h2>
         {description && <p className="mx-auto mt-5 max-w-2xl text-[17px] leading-relaxed text-ink-2">{description}</p>}
@@ -81,8 +77,7 @@ export function SectionHeading({
   return (
     <div className="grid items-end gap-x-12 gap-y-5 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
       <div>
-        {subtitle && <SectionLabel>{subtitle}</SectionLabel>}
-        <h2 className="font-display mt-4 text-[clamp(1.9rem,3.3vw,2.9rem)] font-extrabold leading-[1.05] text-ink">
+        <h2 className="font-display text-[clamp(1.9rem,3.3vw,2.9rem)] font-extrabold leading-[1.05] text-ink">
           {title}
         </h2>
       </div>
@@ -157,11 +152,10 @@ export function StatCounter({
   label: string
   align?: 'center' | 'left'
 }) {
-  const { ref, count } = useCountUp(value)
   return (
-    <div ref={ref} className={align === 'center' ? 'text-center' : ''}>
+    <div className={align === 'center' ? 'text-center' : ''}>
       <div className="font-display whitespace-nowrap text-4xl font-extrabold text-ink tabular-nums sm:text-5xl">
-        {count.toLocaleString('en-IN')}
+        {value.toLocaleString('en-IN')}
         <span className="text-[0.55em] text-amber-700">{suffix}</span>
       </div>
       <p className="mt-2 text-sm text-ink-2">{label}</p>

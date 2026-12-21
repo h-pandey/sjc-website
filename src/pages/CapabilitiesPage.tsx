@@ -33,7 +33,7 @@ export function CapabilitiesPage() {
       <section className="border-y border-edge bg-sand-2 py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <Reveal>
-            <SectionHeading subtitle={c.technicians.eyebrow} title={c.technicians.title} />
+            <SectionHeading title={c.technicians.title} />
             <p className="mt-4 max-w-2xl text-sm text-ink-2">{c.technicians.desc}</p>
           </Reveal>
           <div className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -52,7 +52,7 @@ export function CapabilitiesPage() {
       <section className="py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <Reveal>
-            <SectionHeading subtitle={c.breakdown.eyebrow} title={c.breakdown.title} align="center" />
+            <SectionHeading title={c.breakdown.title} align="center" />
             <p className="mx-auto mt-4 max-w-xl text-center text-sm text-ink-2">{c.breakdown.desc}</p>
           </Reveal>
           <div className="mt-12 space-y-4">

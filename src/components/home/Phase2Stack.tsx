@@ -23,7 +23,6 @@ export function Phase2Stack() {
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <Reveal>
           <SectionHeading
-            subtitle={p.eyebrow}
             title={p.title}
             description={p.desc.replace('{total}', total.toLocaleString('en-IN'))}
           />

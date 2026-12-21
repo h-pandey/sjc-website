@@ -72,7 +72,6 @@ export function ServicesFloor() {
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <Reveal>
           <SectionHeading
-            subtitle={f.eyebrow}
             title={f.title}
             description={f.desc}
             action={
@@ -116,9 +115,6 @@ export function ServicesFloor() {
                 loading="lazy"
                 className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
               />
-              <span className="font-display absolute left-3 top-3 rounded-md bg-white/90 px-2 py-0.5 text-xs font-extrabold text-ink">
-                {String(i + 1).padStart(2, '0')}
-              </span>
             </div>
             <div className="flex flex-1 flex-col gap-2.5 p-5">
               <ServiceIcon index={i} className="h-11 w-11" />
@@ -131,8 +127,7 @@ export function ServicesFloor() {
       </div>
 
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <div className="hazard-rail opacity-85" />
-        <div className="mt-8">
+        <div>
           <Button href="/services" variant="outline">
             {f.allLink}
             <ArrowRight className="h-4 w-4" />

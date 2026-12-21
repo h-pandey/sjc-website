@@ -14,7 +14,6 @@ export function AwardsBand() {
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <Reveal>
           <SectionHeading
-            subtitle={h.eyebrow}
             title={h.title}
             description={h.desc.replace('{count}', String(items.length))}
             action={

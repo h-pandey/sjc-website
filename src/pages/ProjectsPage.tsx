@@ -16,7 +16,7 @@ export function ProjectsPage() {
       <section className="pb-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <Reveal>
-            <SectionHeading subtitle={p.ongoing.eyebrow} title={p.ongoing.title} />
+            <SectionHeading title={p.ongoing.title} />
           </Reveal>
           <div className="mt-12 grid gap-6 lg:grid-cols-2">
             {p.active.map((proj, i) => (
@@ -44,7 +44,7 @@ export function ProjectsPage() {
       <section className="border-y border-edge bg-sand-2 py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <Reveal>
-            <SectionHeading subtitle={p.phase2.eyebrow} title={p.phase2.title} />
+            <SectionHeading title={p.phase2.title} />
             <p className="mt-4 max-w-2xl text-sm text-ink-2">{p.phase2.desc}</p>
           </Reveal>
           <Reveal delay={0.1}>
@@ -101,7 +101,7 @@ export function ProjectsPage() {
       <section className="border-t border-edge py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <Reveal>
-            <SectionHeading subtitle={p.gallery.eyebrow} title={p.gallery.title} />
+            <SectionHeading title={p.gallery.title} />
           </Reveal>
           <div className="mt-12">
             <GalleryGrid
@@ -121,7 +121,7 @@ export function ProjectsPage() {
       <section className="pb-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <Reveal>
-            <SectionHeading subtitle={p.legacy.eyebrow} title={p.legacy.title} />
+            <SectionHeading title={p.legacy.title} />
           </Reveal>
           <div className="mt-12 grid gap-4 sm:grid-cols-2">
             {p.legacyItems.map((proj, i) => (

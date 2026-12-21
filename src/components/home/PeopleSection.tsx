@@ -14,7 +14,7 @@ export function PeopleSection() {
     <section className="bg-white py-24 lg:py-28">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <Reveal>
-          <SectionHeading subtitle={p.eyebrow} title={p.title} description={p.desc} />
+          <SectionHeading title={p.title} description={p.desc} />
         </Reveal>
 
         <div className="mt-12 grid gap-5 md:grid-cols-3">
