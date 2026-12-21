@@ -40,20 +40,17 @@ export function Hero3D() {
   const canvasRef = useRef<HTMLCanvasElement>(null)
   const tonRef = useRef<HTMLSpanElement>(null)
   const barRef = useRef<HTMLElement>(null)
-  const phaseRef = useRef<HTMLSpanElement>(null)
-  const phasesRef = useRef(s.phases)
   const ctrlRef = useRef<SceneController | null>(null)
   const doneRef = useRef(false)
-  // Screen-reader announcement, set once when the erection finishes (the HUD itself updates every frame).
-  const [announce, setAnnounce] = useState('')
   const [noGL, setNoGL] = useState(() => !hasWebGL())
   const [sel, setSel] = useState<PartKey | null>(null)
+  // The part picked so far, for a scene that finishes loading after the pick.
+  const selRef = useRef(sel)
   const reduced = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
-
-  // Keep the phase label in the current language.
-  useEffect(() => {
-    phasesRef.current = s.phases
-  }, [s.phases])
+  // Phase index, kept in React so the label follows the current language. It changes only a few times per build.
+  const [phase, setPhase] = useState(() => (noGL || reduced ? s.phases.length - 1 : 0))
+  // Tonnage for the screen-reader announcement, set once when the erection finishes (the HUD updates every frame).
+  const [doneTonnes, setDoneTonnes] = useState<number | null>(null)
 
   useEffect(() => {
     if (noGL || !canvasRef.current || !stageRef.current) return
@@ -68,18 +65,16 @@ export function Hero3D() {
           stage,
           reduced,
           onPick: setSel,
-          onProgress: (tonnes, fraction, phase) => {
+          onProgress: (tonnes, fraction, p) => {
             if (tonRef.current) tonRef.current.textContent = tonnes.toLocaleString('en-IN')
             if (barRef.current) barRef.current.style.width = `${fraction * 100}%`
-            if (phaseRef.current) phaseRef.current.textContent = phasesRef.current[phase] ?? ''
+            setPhase(p)
             const done = fraction >= 1
-            if (done && !doneRef.current) {
-              const label = phasesRef.current[phasesRef.current.length - 1]
-              setAnnounce(`${label}: ${tonnes.toLocaleString('en-IN')} MT`)
-            }
+            if (done && !doneRef.current) setDoneTonnes(tonnes)
             doneRef.current = done
           },
         })
+        ctrlRef.current.select(selRef.current)
       })
       .catch(() => setNoGL(true))
     return () => {
@@ -90,6 +85,7 @@ export function Hero3D() {
   }, [noGL, reduced])
 
   useEffect(() => {
+    selRef.current = sel
     ctrlRef.current?.select(sel)
   }, [sel])
 
@@ -169,9 +165,7 @@ export function Hero3D() {
             </div>
           )}
           <div className="flex items-center justify-between gap-3 text-sm">
-            <span ref={phaseRef} className="font-semibold text-ink">
-              {noGL || reduced ? s.phases[s.phases.length - 1] : s.phases[0]}
-            </span>
+            <span className="font-semibold text-ink">{s.phases[phase] ?? ''}</span>
             {!noGL && !reduced && (
               <button
                 type="button"
@@ -186,7 +180,7 @@ export function Hero3D() {
         </div>
 
         <div className="sr-only" aria-live="polite">
-          {announce}
+          {doneTonnes !== null && `${s.phases[s.phases.length - 1]}: ${doneTonnes.toLocaleString('en-IN')} MT`}
         </div>
 
         {!noGL && (
