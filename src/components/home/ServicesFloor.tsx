@@ -19,8 +19,9 @@ export function ServicesFloor() {
     let moved = false
     const down = (e: PointerEvent) => {
       if (e.pointerType !== 'mouse' || e.button !== 0) return
-      // Presses below the content box are on the native scrollbar: leave those to the browser.
-      if (e.clientY - el.getBoundingClientRect().top >= el.clientHeight) return
+      // Drag only from a card. A press on the track itself is on its padding, a gap or the
+      // native scrollbar (including macOS overlay scrollbars): leave those to the browser.
+      if (e.target === el) return
       start = { x: e.clientX, left: el.scrollLeft }
       moved = false
       el.setPointerCapture(e.pointerId)
