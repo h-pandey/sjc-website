@@ -217,12 +217,6 @@ export const mission =
 export const vision =
   'To help build new, better, efficient, innovative and eco-friendly steel plants — ensuring longevity through proper maintenance works and shutdowns.'
 
-export const heroImages = [
-  '/gallery/image6.jpeg',
-  '/gallery/image10.jpeg',
-  '/gallery/image12.jpeg',
-  '/gallery/image17.jpeg',
-] as const
 
 export const resourceHubDemoUrl =
   import.meta.env.DEV ? 'http://localhost:5173' : 'http://localhost:5173'

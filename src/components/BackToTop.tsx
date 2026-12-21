@@ -20,7 +20,7 @@ export function BackToTop() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: 16 }}
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          className="fixed bottom-24 right-6 z-40 flex h-11 w-11 items-center justify-center rounded-full border border-white/10 bg-steel-900/90 text-amber-400 shadow-lg backdrop-blur-md transition hover:border-amber-500/40 hover:bg-steel-800 lg:bottom-8"
+          className="fixed bottom-24 right-6 z-40 flex h-11 w-11 items-center justify-center rounded-full border border-edge bg-white/90 text-amber-700 shadow-lift backdrop-blur-md transition hover:border-amber-500 hover:bg-white lg:bottom-8"
           aria-label="Back to top"
         >
           <ArrowUp className="h-5 w-5" />
