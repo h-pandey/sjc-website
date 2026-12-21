@@ -32,7 +32,7 @@ export function ServicesFloor() {
       if (Math.abs(dx) > 4) {
         moved = true
         el.style.scrollSnapType = 'none'
-        el.style.cursor = 'grabbing'
+        el.dataset.dragging = 'true'
       }
       el.scrollLeft = start.left - dx
     }
@@ -41,7 +41,7 @@ export function ServicesFloor() {
       if (el.hasPointerCapture(e.pointerId)) el.releasePointerCapture(e.pointerId)
       start = null
       el.style.scrollSnapType = ''
-      el.style.cursor = ''
+      delete el.dataset.dragging
     }
     const click = (e: MouseEvent) => {
       if (moved) {
@@ -53,11 +53,15 @@ export function ServicesFloor() {
     el.addEventListener('pointerdown', down)
     window.addEventListener('pointermove', move)
     window.addEventListener('pointerup', up)
+    window.addEventListener('pointercancel', up)
+    el.addEventListener('lostpointercapture', up)
     el.addEventListener('click', click, true)
     return () => {
       el.removeEventListener('pointerdown', down)
       window.removeEventListener('pointermove', move)
       window.removeEventListener('pointerup', up)
+      window.removeEventListener('pointercancel', up)
+      el.removeEventListener('lostpointercapture', up)
       el.removeEventListener('click', click, true)
     }
   }, [])
@@ -100,12 +104,12 @@ export function ServicesFloor() {
 
       <div
         ref={track}
-        className="mx-auto mt-10 flex max-w-7xl cursor-grab snap-x snap-mandatory gap-5 overflow-x-auto px-6 pb-6 pt-2 [scrollbar-width:thin] lg:px-8"
+        className="group mx-auto mt-10 flex max-w-7xl snap-x snap-mandatory gap-5 overflow-x-auto px-6 pb-6 pt-2 [scrollbar-width:thin] lg:px-8"
       >
         {t.services.items.map((s, i) => (
           <article
             key={s.title}
-            className="group flex w-[min(80vw,310px)] shrink-0 snap-start select-none flex-col overflow-hidden rounded-2xl border border-edge bg-white shadow-lift transition duration-300 hover:-translate-y-1 hover:shadow-float"
+            className="group/card flex w-[min(80vw,310px)] shrink-0 cursor-grab snap-start select-none group-data-[dragging=true]:cursor-grabbing flex-col overflow-hidden rounded-2xl border border-edge bg-white shadow-lift transition duration-300 hover:-translate-y-1 hover:shadow-float"
           >
             <div className="relative aspect-[16/10] overflow-hidden bg-sand-2">
               <img
@@ -113,7 +117,7 @@ export function ServicesFloor() {
                 alt=""
                 draggable={false}
                 loading="lazy"
-                className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                className="h-full w-full object-cover transition duration-700 group-hover/card:scale-105"
               />
             </div>
             <div className="flex flex-1 flex-col gap-2.5 p-5">

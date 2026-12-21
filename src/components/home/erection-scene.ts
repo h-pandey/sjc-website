@@ -513,6 +513,7 @@ export function createErectionScene({ canvas, stage, reduced, onProgress, onPick
   const onDown = (e: PointerEvent) => {
     down = { x: e.clientX, y: e.clientY, theta, phi, moved: false }
     dragging = true
+    if (e.pointerType === 'mouse') canvas.style.cursor = 'grabbing'
     kick()
   }
   const onUp = (e: PointerEvent) => {
@@ -520,10 +521,12 @@ export function createErectionScene({ canvas, stage, reduced, onProgress, onPick
       const k = pick(e)
       if (k) onPick(k)
     }
+    if (down) canvas.style.cursor = 'grab'
     down = null
     dragging = false
   }
   const onCancel = () => {
+    if (down) canvas.style.cursor = 'grab'
     down = null
     dragging = false
   }
@@ -613,6 +616,8 @@ export function createErectionScene({ canvas, stage, reduced, onProgress, onPick
         if (Array.isArray(m)) m.forEach((x) => x.dispose())
         else m?.dispose()
       })
+      // Release the GL context now; otherwise Chrome drops the oldest one after many visits to Home.
+      renderer.forceContextLoss()
       renderer.dispose()
     },
   }

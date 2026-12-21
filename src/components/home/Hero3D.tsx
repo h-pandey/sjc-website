@@ -156,12 +156,16 @@ export function Hero3D() {
         >
           <div className="hidden text-[13px] text-ink-2 lg:block">{s.tonnageLabel}</div>
           <div className="font-display mt-0.5 whitespace-nowrap text-[28px] font-extrabold tabular-nums text-ink lg:text-[40px]">
-            <span ref={tonRef}>{noGL ? PHASE2_TOTAL_MT.toLocaleString('en-IN') : '0'}</span>{' '}
+            <span ref={tonRef}>{noGL || reduced ? PHASE2_TOTAL_MT.toLocaleString('en-IN') : '0'}</span>{' '}
             <small className="text-[0.45em] text-amber-700">MT</small>
           </div>
           {!noGL && (
             <div className="my-2 hidden h-1.5 overflow-hidden rounded-full bg-sand-2 lg:block">
-              <b ref={barRef} className="block h-full w-0 bg-gradient-to-r from-amber-500 to-orange-600" />
+              <b
+                ref={barRef}
+                className="block h-full w-0 bg-gradient-to-r from-amber-500 to-orange-600"
+                style={reduced ? { width: '100%' } : undefined}
+              />
             </div>
           )}
           <div className="flex items-center justify-between gap-3 text-sm">
