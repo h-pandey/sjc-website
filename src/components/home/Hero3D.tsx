@@ -43,6 +43,9 @@ export function Hero3D() {
   const phaseRef = useRef<HTMLSpanElement>(null)
   const phasesRef = useRef(s.phases)
   const ctrlRef = useRef<SceneController | null>(null)
+  const doneRef = useRef(false)
+  // Screen-reader announcement, set once when the erection finishes (the HUD itself updates every frame).
+  const [announce, setAnnounce] = useState('')
   const [noGL, setNoGL] = useState(() => !hasWebGL())
   const [sel, setSel] = useState<PartKey | null>(null)
   const reduced = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -69,6 +72,12 @@ export function Hero3D() {
             if (tonRef.current) tonRef.current.textContent = tonnes.toLocaleString('en-IN')
             if (barRef.current) barRef.current.style.width = `${fraction * 100}%`
             if (phaseRef.current) phaseRef.current.textContent = phasesRef.current[phase] ?? ''
+            const done = fraction >= 1
+            if (done && !doneRef.current) {
+              const label = phasesRef.current[phasesRef.current.length - 1]
+              setAnnounce(`${label}: ${tonnes.toLocaleString('en-IN')} MT`)
+            }
+            doneRef.current = done
           },
         })
       })
@@ -148,7 +157,6 @@ export function Hero3D() {
         {/* HUD: tonnage climbing as the structure goes up */}
         <div
           className="absolute bottom-3 left-3 z-10 rounded-2xl border border-edge bg-white/85 px-3 py-2.5 shadow-lift backdrop-blur-md sm:px-4 sm:py-3 lg:bottom-7 lg:left-[max(5vw,16px)] lg:w-[330px] lg:px-5 lg:py-4"
-          aria-live="polite"
         >
           <div className="hidden text-[13px] text-ink-2 lg:block">{s.tonnageLabel}</div>
           <div className="font-display mt-0.5 whitespace-nowrap text-[28px] font-extrabold tabular-nums text-ink lg:text-[40px]">
@@ -175,6 +183,10 @@ export function Hero3D() {
               </button>
             )}
           </div>
+        </div>
+
+        <div className="sr-only" aria-live="polite">
+          {announce}
         </div>
 
         {!noGL && (

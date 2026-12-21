@@ -18,9 +18,12 @@ export function ServicesFloor() {
     let start: { x: number; left: number } | null = null
     let moved = false
     const down = (e: PointerEvent) => {
-      if (e.pointerType !== 'mouse') return
+      if (e.pointerType !== 'mouse' || e.button !== 0) return
+      // Presses below the content box are on the native scrollbar: leave those to the browser.
+      if (e.clientY - el.getBoundingClientRect().top >= el.clientHeight) return
       start = { x: e.clientX, left: el.scrollLeft }
       moved = false
+      el.setPointerCapture(e.pointerId)
     }
     const move = (e: PointerEvent) => {
       if (!start) return
@@ -32,7 +35,9 @@ export function ServicesFloor() {
       }
       el.scrollLeft = start.left - dx
     }
-    const up = () => {
+    const up = (e: PointerEvent) => {
+      if (!start) return
+      if (el.hasPointerCapture(e.pointerId)) el.releasePointerCapture(e.pointerId)
       start = null
       el.style.scrollSnapType = ''
       el.style.cursor = ''
