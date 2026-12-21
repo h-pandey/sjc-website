@@ -6,7 +6,7 @@ import { areaColour } from '../../data/services'
 import { useI18n } from '../../i18n/context'
 import { Reveal, SectionHeading } from '../ui'
 
-/** "TSK Phase-II, taken apart": the seven jobs as a stack of slabs sized by tonnage. */
+/** TSK Phase-II jobs: the seven jobs as a stack of slabs sized by tonnage. */
 export function Phase2Stack() {
   const { t } = useI18n()
   const p = t.home.phase2

@@ -38,8 +38,8 @@ export const en = {
   },
   home: {
     activeBadge: 'Active at Tata Steel Kalinganagar & Jindal Steel Angul (Running)',
-    heroTitle: "We erect the steel that steel plants stand on.",
-    heroSub: "Columns, crane girders, roof trusses and blast furnace shells for India's leading integrated steel plants. Precise structural work, delivered safely.",
+    heroTitle: "Structural steel erection for India's steel plants.",
+    heroSub: "Columns, crane girders, roof trusses and blast furnace shells, for Tata Steel, Jindal Steel and L&T. Precise structural work, delivered safely.",
     viewProjects: "See the jobs",
     requestQuote: "Discuss a project",
     stats: [
@@ -92,16 +92,16 @@ export const en = {
     },
     floor: {
       eyebrow: "What we do",
-      title: "Eight trades on one plant floor",
-      desc: "From the blast furnace to the rolling mill, carried out by our own supervisors, fitters, welders and riggers. Drag the floor sideways.",
+      title: "What we do on site",
+      desc: "From the blast furnace to the rolling mill, carried out by our own supervisors, fitters, welders and riggers. Drag the row to see all eight.",
       prev: "Previous services",
       next: "Next services",
       allLink: "All services",
     },
     phase2: {
       eyebrow: "TSK Phase-II",
-      title: "TSK Phase-II, taken apart",
-      desc: "Seven jobs at Tata Steel Kalinganagar, 2020 to 2024, totalling {total} MT. Each slab is one job, sized by its tonnage — pick a job to lift it out of the stack.",
+      title: "Seven jobs at Tata Steel Kalinganagar Phase-II",
+      desc: "2020 to 2024, {total} MT in all. Each slab is one job, sized by its tonnage. Pick a job to see what it involved.",
     },
     running: {
       eyebrow: "Current work",
@@ -118,7 +118,7 @@ export const en = {
     },
     awards: {
       eyebrow: "Recognition",
-      title: "Recognised on site and off it",
+      title: "Safety and industry awards",
       desc: "ISO 45001:2018 certified, a 4-Star Safety rating from Tata Steel, and {count} recognitions between 2024 and 2026.",
       link: "View all awards",
     },
@@ -130,14 +130,14 @@ export const en = {
     },
     gallery: {
       eyebrow: 'On site',
-      title: 'Real work. Real steel plants.',
+      title: 'Photos from our sites',
       desc: 'Photos from active projects at Tata Steel Kalinganagar and across our portfolio — structural erection, piping, crane lifts and safety programmes.',
       cta: 'See full project portfolio',
     },
   },
   process: {
     eyebrow: 'How we work',
-    title: 'From mobilisation to handover',
+    title: 'How we run a job',
     steps: [
       { step: '01', title: 'Scope & mobilisation', desc: 'Review BOQ, plant area requirements and manpower mix. Deploy supervisors, safety stewards and skilled trades to site.' },
       { step: '02', title: 'Fabrication & pre-assembly', desc: 'Structural fabrication, piping spools and equipment prep — aligned to client drawings and weld procedures.' },
@@ -161,8 +161,8 @@ export const en = {
   about: {
     hero: {
       eyebrow: 'Our story',
-      title: 'Three decades of steel plant mastery',
-      desc: 'From Balaji Construction in 1992 to Shree Jagannath Construction today — combining veteran expertise with modern execution.',
+      title: 'Over thirty years in steel plant construction',
+      desc: 'Balaji Construction started in 1992 in Jamshedpur. In 2016 the next generation formed Shree Jagannath Construction and took the work to Odisha.',
     },
     historyTitle: 'Company history',
     history: [
@@ -198,8 +198,8 @@ export const en = {
   services: {
     hero: {
       eyebrow: 'Services',
-      title: 'Full-spectrum steel plant contracting',
-      desc: 'Fabrication, erection, piping, equipment, manpower and maintenance — delivered with safety-first execution across every plant zone.',
+      title: 'What we do inside steel plants',
+      desc: 'Fabrication, erection, piping, equipment, manpower and maintenance, at blast furnaces, steel melt shops, rolling mills and sinter plants.',
     },
     coverage: { eyebrow: 'Coverage', title: 'Plant areas we work in' },
     items: [
@@ -218,8 +218,8 @@ export const en = {
   projects: {
     hero: {
       eyebrow: 'Portfolio',
-      title: "Projects across India's steel heartland",
-      desc: 'From Tata Steel Jamshedpur to Kalinganagar Phase-II — three decades of fabrication and erection at every major integrated steel plant.',
+      title: 'Where we have worked',
+      desc: 'From Tata Steel Jamshedpur to Kalinganagar Phase-II: fabrication and erection at integrated steel plants across India since 1992.',
     },
     ongoing: { eyebrow: 'Ongoing', title: 'Active at Tata Steel Kalinganagar & Jindal Steel Angul' },
     phase2: {
@@ -267,8 +267,8 @@ export const en = {
   gallery: {
     hero: {
       eyebrow: 'Gallery',
-      title: 'Steel, sweat and precision',
-      desc: 'Every photograph from our active sites — structural erection, crane lifts, safety programmes, team recognition and award certificates.',
+      title: 'Site photos',
+      desc: 'Photos from our sites: structural erection, crane lifts, safety programmes, team recognition and award certificates.',
     },
     filters: { all: 'All', project: 'Projects', safety: 'Safety', team: 'Team', award: 'Awards' },
     stats: { photos: 'Photographs', projects: 'Project sites', safety: 'Safety events', team: 'Team moments' },
@@ -277,12 +277,12 @@ export const en = {
   capabilities: {
     hero: {
       eyebrow: 'Capabilities',
-      title: 'Skilled workforce at scale',
+      title: 'Our workforce',
       desc: '800+ workers deployed across Tata Steel Kalinganagar, Jindal Steel Angul and L&T sites — with an average of 15+ years experience in steel plant erection.',
     },
     technicians: {
       eyebrow: 'Technician categories',
-      title: 'Every skill the job demands',
+      title: 'The trades we bring to site',
       desc: 'We manage and rotate manpower as per job requirements and can acquire additional skilled technicians as needed. All workers adhere to strict safety and disciplinary rules at the workplace.',
     },
     breakdown: {
@@ -291,7 +291,7 @@ export const en = {
       desc: 'Sample from active workmen register — CRM, Pellet Plant & BF-2 at Kalinganagar.',
     },
     closing: {
-      title: 'Perfect mix of skills and experience',
+      title: 'Experienced supervisors, skilled trades',
       desc: 'Our organisation combines veteran supervisors with skilled tradespeople — fitters, welders, riggers, fabricators and safety stewards — all dedicated to on-time, safe delivery. We can scale teams rapidly for shutdowns and expansion projects.',
     },
     techniciansList: [
@@ -313,7 +313,7 @@ export const en = {
     hero: {
       eyebrow: 'Recognition',
       title: 'Awards & certifications',
-      desc: 'In just a decade since 2016, Shree Jagannath Construction has earned prestigious recognition from Tata Steel, India 5000 and national industry forums.',
+      desc: 'Since 2016, Shree Jagannath Construction has been recognised by Tata Steel, India 5000 and national industry forums.',
     },
     highlights: {
       safety: 'Safety Rating — Tata Steel',
@@ -340,7 +340,7 @@ export const en = {
   contact: {
     hero: {
       eyebrow: 'Contact',
-      title: "Let's discuss your project",
+      title: 'Tell us about your project',
       desc: 'Share your scope — fabrication, erection, manpower or maintenance — and we\'ll get back to you promptly.',
     },
     banner: {

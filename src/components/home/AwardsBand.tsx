@@ -2,7 +2,7 @@ import { ArrowRight, ShieldCheck } from 'lucide-react'
 import { useI18n } from '../../i18n/context'
 import { Button, Reveal, SectionHeading } from '../ui'
 
-/** "Recognised on site and off it": trophy photo, ISO badge and the awards list by year. */
+/** Awards band: trophy photo, ISO badge and the awards list by year. */
 export function AwardsBand() {
   const { t } = useI18n()
   const h = t.home.awards
